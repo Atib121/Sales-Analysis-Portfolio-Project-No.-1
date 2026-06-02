@@ -1,0 +1,1001 @@
+﻿Order_ID,Order_Date,Category,Sub_Category,Product_Name,State,Sales,Quantity,Discount_Percent,Profit
+1000,2026-03-07,Technology,Phones,Nearly Phone,Gujarat,75643,5,25,14961
+1001,2026-04-08,Furniture,Sofas,Front Sofa,Rajasthan,2470,12,5,289
+1002,2026-01-12,Technology,Accessories,Above Accessorie,Delhi,45160,5,25,3008
+1003,2026-04-18,Technology,Tablets,Away Tablet,Karnataka,50409,3,5,11741
+1004,2026-03-28,Office Supplies,Labels,Movement Label,Rajasthan,7003,6,35,1070
+1005,2026-03-28,Office Supplies,Pens,Present Pen,Maharashtra,57854,11,25,13205
+1006,2026-04-29,Technology,Tablets,Wind Tablet,Delhi,55783,5,5,4318
+1007,2026-04-06,Furniture,Chairs,Per Chair,Gujarat,21455,10,25,-2292
+1008,2026-02-14,Office Supplies,Labels,Western Label,Rajasthan,45494,1,10,11066
+1009,2026-02-13,Office Supplies,Labels,Officer Label,Maharashtra,32603,15,25,5420
+1010,2026-04-03,Office Supplies,Storage,Sometimes Storag,Rajasthan,17711,12,35,4916
+1011,2026-01-27,Office Supplies,Labels,I Label,Rajasthan,70782,7,30,13520
+1012,2026-02-25,Office Supplies,Pens,Structure Pen,Gujarat,32637,13,40,4433
+1013,2026-01-07,Furniture,Chairs,Admit Chair,Delhi,8686,1,30,-2986
+1014,2026-03-01,Furniture,Chairs,Entire Chair,Rajasthan,20942,1,25,271
+1015,2026-04-02,Technology,Accessories,A Accessorie,Gujarat,26570,7,5,3700
+1016,2026-03-28,Furniture,Tables,Community Table,Maharashtra,15600,10,40,-1728
+1017,2026-02-02,Technology,Phones,House Phone,Rajasthan,34449,2,15,6624
+1018,2026-03-19,Office Supplies,Paper,Like Pape,Maharashtra,13765,14,35,2758
+1019,2026-04-05,Technology,Phones,Fly Phone,Karnataka,67504,1,10,14311
+1020,2026-02-21,Technology,Accessories,Need Accessorie,Gujarat,73236,10,25,20344
+1021,2026-04-28,Furniture,Sofas,Four Sofa,Karnataka,12832,15,30,296
+1022,2026-04-26,Office Supplies,Labels,Short Label,Rajasthan,46772,7,30,6376
+1023,2026-01-31,Furniture,Chairs,Ever Chair,Karnataka,30116,11,25,-448
+1024,2026-01-18,Furniture,Bookcases,Time Bookcase,Delhi,36323,12,5,7158
+1025,2026-04-20,Technology,Accessories,Rest Accessorie,Gujarat,19080,4,10,4501
+1026,2026-04-25,Furniture,Bookcases,Yourself Bookcase,Rajasthan,70641,3,40,-3903
+1027,2026-01-01,Technology,Accessories,Model Accessorie,Karnataka,42386,1,35,6577
+1028,2026-03-21,Technology,Tablets,Though Tablet,Gujarat,72706,7,5,11349
+1029,2026-01-19,Furniture,Sofas,Business Sofa,Delhi,65036,1,5,10988
+1030,2026-04-10,Furniture,Sofas,Save Sofa,Delhi,74838,2,40,-3916
+1031,2026-04-21,Office Supplies,Paper,Risk Pape,Gujarat,38750,7,35,2440
+1032,2026-02-11,Furniture,Chairs,Industry Chair,Delhi,24505,2,35,-1768
+1033,2026-03-25,Furniture,Sofas,Case Sofa,Delhi,6252,14,5,1038
+1034,2026-01-18,Furniture,Chairs,His Chair,Rajasthan,54225,6,25,-3161
+1035,2026-02-04,Technology,Tablets,Anyone Tablet,Gujarat,64827,8,35,17385
+1036,2026-03-12,Technology,Laptops,They Laptop,Delhi,67294,8,20,18418
+1037,2026-01-27,Office Supplies,Binders,Lot Binder,Maharashtra,60676,7,10,13373
+1038,2026-01-10,Furniture,Tables,Picture Table,Delhi,77671,8,40,-1550
+1039,2026-04-08,Office Supplies,Binders,Image Binder,Gujarat,50838,2,40,14289
+1040,2026-04-23,Office Supplies,Pens,Skill Pen,Maharashtra,78252,10,40,6176
+1041,2026-01-28,Technology,Laptops,Just Laptop,Karnataka,22057,10,30,5075
+1042,2026-01-15,Technology,Phones,Number Phone,Delhi,30472,4,15,3986
+1043,2026-02-08,Furniture,Chairs,Find Chair,Maharashtra,54215,7,35,288
+1044,2026-01-13,Furniture,Chairs,Toward Chair,Karnataka,29449,10,40,-1567
+1045,2026-03-13,Office Supplies,Binders,Physical Binder,Maharashtra,26555,14,25,3853
+1046,2026-04-04,Office Supplies,Pens,Area Pen,Karnataka,23361,13,30,5688
+1047,2026-01-04,Office Supplies,Storage,Eight Storag,Delhi,28582,13,30,4072
+1048,2026-02-27,Furniture,Bookcases,Police Bookcase,Delhi,63370,7,30,-3170
+1049,2026-01-27,Technology,Tablets,Glass Tablet,Karnataka,4928,1,15,753
+1050,2026-04-23,Furniture,Chairs,Catch Chair,Delhi,43295,12,15,3554
+1051,2026-01-05,Technology,Laptops,Level Laptop,Delhi,20903,9,20,3239
+1052,2026-04-13,Technology,Accessories,Box Accessorie,Rajasthan,15137,6,10,4261
+1053,2026-04-24,Furniture,Chairs,Stay Chair,Gujarat,11986,1,15,2173
+1054,2026-04-10,Office Supplies,Paper,Voice Pape,Maharashtra,39139,1,35,10767
+1055,2026-03-16,Technology,Laptops,Sort Laptop,Rajasthan,52958,5,15,15165
+1056,2026-03-09,Furniture,Bookcases,Value Bookcase,Rajasthan,3941,11,5,503
+1057,2026-03-22,Furniture,Chairs,Energy Chair,Karnataka,74079,4,40,-1177
+1058,2026-02-25,Furniture,Bookcases,Weight Bookcase,Maharashtra,5300,11,15,1375
+1059,2026-04-12,Furniture,Chairs,Effect Chair,Gujarat,77031,11,20,17181
+1060,2026-01-16,Office Supplies,Pens,Book Pen,Gujarat,62292,15,40,13484
+1061,2026-02-19,Furniture,Chairs,Democratic Chair,Rajasthan,9963,3,5,507
+1062,2026-01-17,Furniture,Tables,Such Table,Maharashtra,35174,15,40,-985
+1063,2026-02-09,Technology,Phones,Card Phone,Maharashtra,8995,1,30,2073
+1064,2026-01-13,Office Supplies,Pens,Discover Pen,Rajasthan,60332,7,5,4065
+1065,2026-01-23,Furniture,Sofas,Me Sofa,Rajasthan,52854,10,25,-261
+1066,2026-01-30,Technology,Phones,Great Phone,Karnataka,75118,7,35,4208
+1067,2026-03-19,Technology,Tablets,Society Tablet,Karnataka,43643,14,25,11843
+1068,2026-04-09,Furniture,Bookcases,Accept Bookcase,Gujarat,40221,3,40,-2298
+1069,2026-03-30,Technology,Phones,Without Phone,Maharashtra,59758,2,10,11945
+1070,2026-03-17,Office Supplies,Pens,Young Pen,Maharashtra,53744,14,30,9165
+1071,2026-02-23,Furniture,Chairs,Debate Chair,Maharashtra,27971,14,30,-187
+1072,2026-03-04,Office Supplies,Pens,Data Pen,Delhi,9365,6,40,2328
+1073,2026-01-10,Technology,Phones,Most Phone,Maharashtra,13465,14,5,1579
+1074,2026-05-01,Furniture,Chairs,Season Chair,Delhi,74720,14,35,-623
+1075,2026-01-25,Technology,Accessories,His Accessorie,Karnataka,678,13,40,119
+1076,2026-02-01,Technology,Accessories,Never Accessorie,Maharashtra,74774,8,10,17075
+1077,2026-04-01,Office Supplies,Paper,Industry Pape,Delhi,23205,10,15,3615
+1078,2026-02-13,Office Supplies,Storage,Necessary Storag,Rajasthan,17301,15,30,1148
+1079,2026-01-04,Furniture,Tables,Court Table,Karnataka,33791,7,25,-770
+1080,2026-03-31,Office Supplies,Storage,Authority Storag,Gujarat,72889,15,5,18944
+1081,2026-01-07,Furniture,Tables,Look Table,Rajasthan,27477,1,10,1529
+1082,2026-01-06,Furniture,Tables,Common Table,Rajasthan,44876,2,30,-3352
+1083,2026-01-15,Technology,Accessories,Region Accessorie,Karnataka,2600,5,25,395
+1084,2026-03-27,Technology,Tablets,Too Tablet,Karnataka,37389,3,25,9435
+1085,2026-04-05,Office Supplies,Binders,Popular Binder,Karnataka,6812,2,25,887
+1086,2026-01-24,Technology,Laptops,Forget Laptop,Gujarat,885,10,30,127
+1087,2026-02-14,Technology,Laptops,Affect Laptop,Karnataka,19759,3,15,2675
+1088,2026-02-18,Office Supplies,Pens,Head Pen,Delhi,2903,3,15,280
+1089,2026-03-18,Office Supplies,Storage,Join Storag,Rajasthan,51041,8,15,11605
+1090,2026-02-17,Furniture,Bookcases,Think Bookcase,Gujarat,25679,5,30,-4636
+1091,2026-02-13,Technology,Phones,All Phone,Delhi,59675,12,5,4806
+1092,2026-03-21,Technology,Phones,Data Phone,Rajasthan,66552,8,15,7482
+1093,2026-04-11,Office Supplies,Binders,Nothing Binder,Gujarat,654,11,10,177
+1094,2026-01-27,Office Supplies,Storage,Strategy Storag,Gujarat,18812,5,30,4737
+1095,2026-02-02,Furniture,Sofas,Election Sofa,Rajasthan,62311,6,35,-1104
+1096,2026-04-08,Furniture,Sofas,Recent Sofa,Gujarat,35732,7,40,-3026
+1097,2026-04-09,Technology,Phones,However Phone,Rajasthan,73773,5,15,20369
+1098,2026-04-10,Furniture,Chairs,Business Chair,Karnataka,38272,7,20,3669
+1099,2026-02-14,Office Supplies,Paper,Small Pape,Gujarat,18848,6,30,5558
+1100,2026-01-13,Office Supplies,Paper,Oil Pape,Gujarat,3899,6,40,1162
+1101,2026-01-04,Technology,Accessories,Born Accessorie,Maharashtra,37184,15,40,9173
+1102,2026-04-14,Furniture,Tables,Professor Table,Rajasthan,9982,13,5,1803
+1103,2026-03-05,Furniture,Tables,Light Table,Gujarat,11819,5,15,1987
+1104,2026-05-01,Furniture,Sofas,State Sofa,Delhi,48507,5,20,10342
+1105,2026-03-15,Office Supplies,Storage,South Storag,Karnataka,54200,14,5,15744
+1106,2026-02-16,Technology,Phones,Old Phone,Gujarat,72024,6,15,12568
+1107,2026-01-03,Technology,Tablets,Activity Tablet,Delhi,23337,3,10,5200
+1108,2026-02-03,Technology,Tablets,Week Tablet,Delhi,5849,6,15,1543
+1109,2026-02-18,Office Supplies,Binders,Court Binder,Rajasthan,23752,5,20,4518
+1110,2026-04-05,Technology,Tablets,Those Tablet,Karnataka,4962,6,10,511
+1111,2026-02-01,Office Supplies,Labels,Agency Label,Delhi,45905,12,5,12257
+1112,2026-03-23,Office Supplies,Storage,Trial Storag,Gujarat,75099,6,15,3922
+1113,2026-02-18,Furniture,Bookcases,Member Bookcase,Gujarat,75079,5,20,17629
+1114,2026-04-25,Office Supplies,Paper,Same Pape,Maharashtra,28908,3,25,2387
+1115,2026-01-20,Furniture,Chairs,Painting Chair,Maharashtra,24105,12,25,-2284
+1116,2026-04-18,Technology,Tablets,Hold Tablet,Maharashtra,72059,15,5,3904
+1117,2026-01-18,Furniture,Sofas,Network Sofa,Gujarat,60145,13,35,-4710
+1118,2026-03-25,Technology,Tablets,Station Tablet,Gujarat,59248,13,35,16416
+1119,2026-04-09,Technology,Phones,Radio Phone,Delhi,77489,8,10,11183
+1120,2026-04-19,Office Supplies,Labels,Exactly Label,Maharashtra,33675,14,10,5389
+1121,2026-04-08,Office Supplies,Binders,Report Binder,Maharashtra,17130,14,10,4073
+1122,2026-04-30,Technology,Accessories,Now Accessorie,Gujarat,42561,12,35,4129
+1123,2026-03-02,Furniture,Chairs,Similar Chair,Maharashtra,20745,4,20,5023
+1124,2026-03-11,Technology,Laptops,Choice Laptop,Rajasthan,17102,4,20,5115
+1125,2026-01-13,Office Supplies,Labels,Wide Label,Gujarat,2635,14,20,754
+1126,2026-04-25,Office Supplies,Binders,Week Binder,Karnataka,33588,5,15,7403
+1127,2026-04-29,Furniture,Bookcases,Newspaper Bookcase,Gujarat,21252,6,30,-1007
+1128,2026-01-08,Furniture,Tables,Dark Table,Karnataka,40514,1,10,4683
+1129,2026-04-26,Furniture,Tables,Example Table,Rajasthan,34335,4,5,8504
+1130,2026-03-19,Furniture,Tables,Bring Table,Delhi,78431,11,10,21320
+1131,2026-01-15,Furniture,Tables,Long Table,Gujarat,49815,8,15,5847
+1132,2026-02-13,Furniture,Sofas,Seem Sofa,Rajasthan,68998,13,25,-4998
+1133,2026-03-10,Furniture,Bookcases,Shoulder Bookcase,Karnataka,27965,9,25,255
+1134,2026-01-15,Office Supplies,Storage,Easy Storag,Rajasthan,32906,3,20,2910
+1135,2026-03-03,Office Supplies,Binders,Seem Binder,Delhi,1423,15,5,237
+1136,2026-03-27,Furniture,Sofas,Media Sofa,Maharashtra,74896,8,5,15333
+1137,2026-02-08,Technology,Accessories,Movement Accessorie,Maharashtra,64142,2,35,14790
+1138,2026-04-01,Furniture,Tables,Improve Table,Gujarat,20335,15,35,-2261
+1139,2026-01-20,Office Supplies,Storage,Fact Storag,Gujarat,634,5,15,86
+1140,2026-03-18,Office Supplies,Binders,These Binder,Rajasthan,10228,4,5,872
+1141,2026-03-12,Furniture,Chairs,School Chair,Rajasthan,3418,8,30,-4590
+1142,2026-03-06,Office Supplies,Pens,Pm Pen,Rajasthan,70258,6,10,3788
+1143,2026-03-15,Office Supplies,Binders,Student Binder,Karnataka,59430,12,20,14200
+1144,2026-01-13,Office Supplies,Pens,Throw Pen,Karnataka,61766,13,15,7116
+1145,2026-03-14,Furniture,Bookcases,Nice Bookcase,Karnataka,19919,13,25,-655
+1146,2026-02-17,Furniture,Sofas,Part Sofa,Karnataka,55018,1,40,-2242
+1147,2026-04-11,Furniture,Sofas,Market Sofa,Gujarat,56890,4,15,6747
+1148,2026-04-22,Technology,Laptops,Forward Laptop,Rajasthan,43966,5,10,3386
+1149,2026-02-26,Furniture,Sofas,Myself Sofa,Rajasthan,42088,4,35,-2658
+1150,2026-02-19,Furniture,Chairs,Program Chair,Rajasthan,54294,2,40,-552
+1151,2026-01-06,Technology,Phones,Trip Phone,Gujarat,41017,14,35,10010
+1152,2026-02-01,Office Supplies,Paper,Low Pape,Gujarat,3282,13,35,202
+1153,2026-02-01,Technology,Tablets,Admit Tablet,Rajasthan,58183,5,15,17334
+1154,2026-04-16,Office Supplies,Storage,Throughout Storag,Gujarat,44267,6,5,9553
+1155,2026-01-05,Furniture,Tables,Physical Table,Delhi,43052,11,35,-108
+1156,2026-04-08,Office Supplies,Storage,Now Storag,Rajasthan,41891,4,30,12001
+1157,2026-04-29,Furniture,Chairs,Six Chair,Delhi,16236,15,25,-176
+1158,2026-04-02,Technology,Accessories,Enter Accessorie,Gujarat,5309,11,20,284
+1159,2026-04-04,Technology,Tablets,Trial Tablet,Gujarat,62852,14,40,16438
+1160,2026-03-06,Technology,Tablets,Degree Tablet,Gujarat,2444,14,40,335
+1161,2026-01-30,Furniture,Bookcases,Weight Bookcase,Rajasthan,29880,9,30,-2020
+1162,2026-03-22,Furniture,Bookcases,Economic Bookcase,Rajasthan,2450,5,15,401
+1163,2026-01-05,Office Supplies,Paper,Opportunity Pape,Gujarat,22147,6,30,2116
+1164,2026-03-09,Technology,Accessories,Sit Accessorie,Delhi,77787,7,20,8978
+1165,2026-01-28,Office Supplies,Binders,Defense Binder,Maharashtra,8979,12,5,1374
+1166,2026-02-20,Furniture,Sofas,Southern Sofa,Rajasthan,61993,12,30,-2029
+1167,2026-02-26,Technology,Phones,Cold Phone,Gujarat,26431,15,25,1822
+1168,2026-01-01,Technology,Phones,Both Phone,Karnataka,33008,15,5,2643
+1169,2026-04-13,Office Supplies,Pens,Yard Pen,Gujarat,35170,5,30,3458
+1170,2026-02-11,Furniture,Chairs,Thing Chair,Maharashtra,56955,1,20,6556
+1171,2026-02-21,Office Supplies,Labels,Mission Label,Delhi,16992,10,40,1349
+1172,2026-04-08,Technology,Phones,School Phone,Gujarat,49001,9,40,3473
+1173,2026-04-12,Technology,Laptops,Fly Laptop,Delhi,21771,15,40,4346
+1174,2026-02-24,Office Supplies,Binders,Relationship Binder,Karnataka,78867,14,10,10440
+1175,2026-01-15,Office Supplies,Storage,Through Storag,Karnataka,29028,6,35,5897
+1176,2026-02-26,Office Supplies,Pens,Fast Pen,Delhi,1911,2,15,382
+1177,2026-03-06,Office Supplies,Labels,Quality Label,Maharashtra,43226,7,20,3258
+1178,2026-01-11,Furniture,Chairs,Chair Chair,Delhi,3714,9,20,730
+1179,2026-04-11,Technology,Accessories,Song Accessorie,Maharashtra,56252,13,5,9017
+1180,2026-04-13,Furniture,Tables,Red Table,Karnataka,15138,2,25,-1941
+1181,2026-03-02,Furniture,Sofas,Choose Sofa,Delhi,3197,6,15,354
+1182,2026-02-13,Furniture,Sofas,Court Sofa,Karnataka,32179,4,30,-2100
+1183,2026-01-12,Office Supplies,Pens,Pick Pen,Karnataka,69787,15,30,19901
+1184,2026-04-15,Furniture,Bookcases,Capital Bookcase,Delhi,57450,9,25,-3398
+1185,2026-03-14,Office Supplies,Pens,Subject Pen,Delhi,45738,8,15,6674
+1186,2026-02-05,Technology,Tablets,Play Tablet,Delhi,54809,10,20,10653
+1187,2026-01-21,Office Supplies,Labels,Special Label,Delhi,73582,10,20,6477
+1188,2026-03-19,Technology,Laptops,Herself Laptop,Rajasthan,29879,7,5,7862
+1189,2026-03-28,Technology,Tablets,Newspaper Tablet,Delhi,10246,8,10,841
+1190,2026-02-25,Furniture,Chairs,Career Chair,Rajasthan,49544,1,25,-3763
+1191,2026-04-16,Office Supplies,Binders,Once Binder,Karnataka,1553,10,30,107
+1192,2026-02-12,Office Supplies,Binders,Both Binder,Delhi,31613,6,15,9236
+1193,2026-04-29,Technology,Phones,Blue Phone,Karnataka,56095,13,40,15544
+1194,2026-03-22,Technology,Phones,Traditional Phone,Rajasthan,69544,10,30,5847
+1195,2026-05-01,Office Supplies,Pens,Think Pen,Maharashtra,72389,12,15,14222
+1196,2026-03-29,Office Supplies,Storage,On Storag,Gujarat,50929,1,35,9757
+1197,2026-03-21,Furniture,Chairs,Prepare Chair,Maharashtra,10350,2,5,2607
+1198,2026-01-01,Furniture,Bookcases,Statement Bookcase,Karnataka,29964,2,5,3037
+1199,2026-01-22,Technology,Phones,Office Phone,Maharashtra,61130,15,15,11199
+1200,2026-02-07,Furniture,Bookcases,Street Bookcase,Delhi,52238,12,5,3811
+1201,2026-02-28,Office Supplies,Pens,By Pen,Karnataka,19412,7,5,2054
+1202,2026-04-22,Technology,Phones,Consider Phone,Gujarat,31189,8,40,4394
+1203,2026-01-18,Technology,Phones,Protect Phone,Rajasthan,32194,8,15,9620
+1204,2026-02-02,Furniture,Tables,Fire Table,Maharashtra,18162,12,25,-1007
+1205,2026-02-05,Office Supplies,Paper,Whose Pape,Gujarat,66367,9,5,17840
+1206,2026-01-20,Furniture,Sofas,Wall Sofa,Delhi,61339,2,5,16525
+1207,2026-04-04,Office Supplies,Binders,Capital Binder,Karnataka,59554,13,5,11192
+1208,2026-02-06,Technology,Phones,Voice Phone,Karnataka,17189,5,25,1606
+1209,2026-04-09,Office Supplies,Binders,Sport Binder,Delhi,56265,14,20,10599
+1210,2026-01-18,Furniture,Bookcases,Continue Bookcase,Karnataka,6858,1,25,-4972
+1211,2026-01-27,Technology,Tablets,Sit Tablet,Delhi,15577,3,35,2367
+1212,2026-03-28,Furniture,Tables,Likely Table,Karnataka,6474,7,25,-1453
+1213,2026-02-26,Office Supplies,Labels,Policy Label,Rajasthan,72760,8,30,7087
+1214,2026-03-24,Technology,Laptops,Table Laptop,Rajasthan,28787,13,5,7924
+1215,2026-04-09,Office Supplies,Paper,Art Pape,Rajasthan,18417,6,20,3184
+1216,2026-03-12,Technology,Phones,Behavior Phone,Gujarat,35330,15,15,6029
+1217,2026-01-01,Office Supplies,Paper,Stock Pape,Delhi,6825,3,5,394
+1218,2026-03-28,Furniture,Sofas,Make Sofa,Rajasthan,29657,1,30,-1979
+1219,2026-02-11,Office Supplies,Paper,Value Pape,Maharashtra,38460,2,30,8501
+1220,2026-03-03,Furniture,Bookcases,Action Bookcase,Maharashtra,18481,12,40,-2556
+1221,2026-04-28,Technology,Laptops,Teach Laptop,Maharashtra,19052,7,20,4366
+1222,2026-04-27,Furniture,Tables,Past Table,Gujarat,52091,8,15,8277
+1223,2026-04-06,Furniture,Sofas,Watch Sofa,Delhi,62887,14,5,17578
+1224,2026-03-06,Furniture,Chairs,Form Chair,Delhi,78559,4,40,410
+1225,2026-01-10,Furniture,Bookcases,Teach Bookcase,Maharashtra,2343,9,5,326
+1226,2026-02-15,Furniture,Tables,Interesting Table,Gujarat,62761,10,25,278
+1227,2026-01-17,Furniture,Sofas,Full Sofa,Delhi,64097,8,5,9491
+1228,2026-02-14,Office Supplies,Labels,Camera Label,Karnataka,40144,12,5,5953
+1229,2026-01-08,Office Supplies,Labels,Physical Label,Delhi,3029,10,40,457
+1230,2026-01-13,Technology,Laptops,Meeting Laptop,Karnataka,32807,15,40,4028
+1231,2026-03-17,Furniture,Chairs,Leave Chair,Karnataka,36697,1,20,4580
+1232,2026-04-02,Office Supplies,Labels,Myself Label,Delhi,73810,6,20,6025
+1233,2026-04-18,Technology,Phones,More Phone,Gujarat,62075,15,35,12639
+1234,2026-02-22,Office Supplies,Pens,Cover Pen,Delhi,23377,6,20,1971
+1235,2026-01-20,Technology,Laptops,Else Laptop,Delhi,48737,4,25,7841
+1236,2026-01-18,Office Supplies,Paper,Daughter Pape,Maharashtra,49871,8,10,13278
+1237,2026-02-26,Furniture,Tables,Actually Table,Gujarat,625,15,5,47
+1238,2026-03-11,Technology,Accessories,Image Accessorie,Karnataka,42434,13,10,3716
+1239,2026-05-01,Furniture,Chairs,Modern Chair,Karnataka,73872,14,35,-1415
+1240,2026-04-16,Technology,Accessories,Board Accessorie,Gujarat,22149,3,40,3925
+1241,2026-02-21,Office Supplies,Storage,Cost Storag,Rajasthan,22570,12,25,5899
+1242,2026-02-12,Technology,Tablets,Goal Tablet,Maharashtra,68426,15,15,18620
+1243,2026-01-07,Technology,Tablets,Color Tablet,Gujarat,12013,15,15,2364
+1244,2026-03-31,Technology,Accessories,Physical Accessorie,Maharashtra,53464,5,15,6389
+1245,2026-01-04,Technology,Accessories,Would Accessorie,Karnataka,14528,4,20,3997
+1246,2026-02-25,Office Supplies,Binders,Show Binder,Rajasthan,47848,6,40,13046
+1247,2026-01-19,Technology,Tablets,Smile Tablet,Karnataka,52626,15,5,3738
+1248,2026-04-30,Office Supplies,Pens,Ahead Pen,Gujarat,9645,4,15,2553
+1249,2026-02-16,Furniture,Sofas,Able Sofa,Rajasthan,16106,2,35,-4872
+1250,2026-03-17,Furniture,Sofas,Pretty Sofa,Maharashtra,48348,13,35,-1098
+1251,2026-04-27,Furniture,Bookcases,People Bookcase,Rajasthan,20736,13,30,-2596
+1252,2026-04-20,Office Supplies,Storage,Clearly Storag,Gujarat,74480,6,15,21375
+1253,2026-03-25,Technology,Tablets,Soon Tablet,Gujarat,46943,14,10,11222
+1254,2026-03-18,Office Supplies,Paper,Investment Pape,Maharashtra,13914,15,15,3557
+1255,2026-01-17,Furniture,Sofas,Eat Sofa,Rajasthan,4222,8,10,942
+1256,2026-01-23,Furniture,Chairs,Discuss Chair,Gujarat,60320,9,5,16028
+1257,2026-01-18,Technology,Accessories,Indicate Accessorie,Karnataka,78103,10,20,8441
+1258,2026-01-14,Office Supplies,Binders,Still Binder,Karnataka,3223,9,25,356
+1259,2026-02-16,Technology,Phones,Feeling Phone,Gujarat,40787,9,10,4477
+1260,2026-04-12,Office Supplies,Storage,Simple Storag,Gujarat,24290,10,40,4514
+1261,2026-04-27,Technology,Tablets,Especially Tablet,Delhi,3189,4,35,528
+1262,2026-04-02,Technology,Accessories,Quality Accessorie,Rajasthan,70483,15,40,8954
+1263,2026-02-28,Technology,Tablets,Success Tablet,Delhi,38147,9,20,3850
+1264,2026-02-03,Furniture,Tables,Action Table,Karnataka,46038,5,20,10809
+1265,2026-04-28,Furniture,Chairs,Audience Chair,Gujarat,41571,8,40,-3234
+1266,2026-03-06,Technology,Accessories,Later Accessorie,Karnataka,74530,7,20,21324
+1267,2026-04-20,Furniture,Bookcases,Yard Bookcase,Rajasthan,63828,11,35,-3505
+1268,2026-03-01,Technology,Laptops,Production Laptop,Karnataka,67491,3,35,18937
+1269,2026-02-04,Technology,Phones,Significant Phone,Gujarat,30031,13,35,2329
+1270,2026-02-18,Furniture,Chairs,Remember Chair,Delhi,40506,3,30,-3902
+1271,2026-03-16,Office Supplies,Labels,Rich Label,Delhi,23126,11,15,4415
+1272,2026-03-10,Furniture,Bookcases,On Bookcase,Delhi,44988,13,5,3621
+1273,2026-04-27,Technology,Laptops,Movement Laptop,Maharashtra,57282,15,30,12761
+1274,2026-02-11,Office Supplies,Storage,Catch Storag,Karnataka,57070,1,30,6485
+1275,2026-01-23,Technology,Tablets,Cause Tablet,Rajasthan,3202,3,25,552
+1276,2026-03-10,Furniture,Chairs,Away Chair,Karnataka,20792,1,40,-683
+1277,2026-04-15,Technology,Tablets,Travel Tablet,Maharashtra,20467,11,5,1824
+1278,2026-02-22,Office Supplies,Labels,Run Label,Rajasthan,22432,15,10,3426
+1279,2026-04-28,Furniture,Chairs,Suggest Chair,Delhi,2100,13,30,-4043
+1280,2026-01-05,Technology,Accessories,Keep Accessorie,Delhi,9989,3,25,2482
+1281,2026-01-31,Furniture,Sofas,Certainly Sofa,Delhi,63288,15,25,-3282
+1282,2026-01-30,Office Supplies,Storage,Husband Storag,Karnataka,79874,1,25,7742
+1283,2026-04-16,Technology,Phones,Occur Phone,Rajasthan,67780,15,10,19746
+1284,2026-03-20,Office Supplies,Binders,Between Binder,Maharashtra,3432,6,25,432
+1285,2026-03-17,Technology,Tablets,Lot Tablet,Maharashtra,67458,4,5,9324
+1286,2026-02-26,Office Supplies,Storage,Rest Storag,Delhi,55815,8,40,6521
+1287,2026-04-25,Technology,Accessories,Director Accessorie,Rajasthan,72877,4,15,9638
+1288,2026-01-15,Office Supplies,Binders,Answer Binder,Rajasthan,42334,4,20,5844
+1289,2026-03-10,Furniture,Tables,Top Table,Gujarat,51969,7,30,-2429
+1290,2026-02-16,Technology,Accessories,Weight Accessorie,Maharashtra,79149,7,30,6676
+1291,2026-03-28,Technology,Phones,Executive Phone,Rajasthan,51254,9,40,13980
+1292,2026-02-03,Technology,Laptops,Gas Laptop,Karnataka,61137,11,30,5434
+1293,2026-01-26,Furniture,Sofas,Leg Sofa,Rajasthan,37213,13,25,-2382
+1294,2026-01-18,Furniture,Chairs,Speech Chair,Rajasthan,25985,5,35,480
+1295,2026-03-19,Furniture,Bookcases,Now Bookcase,Rajasthan,24878,12,20,4220
+1296,2026-02-27,Technology,Accessories,Weight Accessorie,Karnataka,78570,7,40,13271
+1297,2026-02-27,Furniture,Sofas,Live Sofa,Delhi,72922,11,35,-3895
+1298,2026-04-18,Technology,Tablets,Hear Tablet,Maharashtra,79804,8,35,17201
+1299,2026-04-04,Technology,Accessories,Clearly Accessorie,Maharashtra,5767,8,15,1293
+1300,2026-03-10,Furniture,Chairs,Outside Chair,Delhi,45497,1,5,4419
+1301,2026-01-04,Technology,Phones,Happy Phone,Rajasthan,76609,2,20,13714
+1302,2026-01-26,Furniture,Chairs,Performance Chair,Delhi,55286,13,20,5583
+1303,2026-01-19,Office Supplies,Labels,Candidate Label,Delhi,60250,14,5,3483
+1304,2026-02-11,Furniture,Tables,Including Table,Karnataka,36586,12,30,-1737
+1305,2026-04-03,Technology,Tablets,Suggest Tablet,Delhi,26061,2,25,2401
+1306,2026-04-17,Furniture,Bookcases,Beyond Bookcase,Gujarat,32370,1,20,4514
+1307,2026-03-17,Furniture,Sofas,Building Sofa,Gujarat,39881,15,15,8485
+1308,2026-02-28,Office Supplies,Paper,Become Pape,Delhi,73374,14,20,16675
+1309,2026-03-17,Furniture,Bookcases,Oil Bookcase,Maharashtra,77844,6,35,-4906
+1310,2026-04-17,Technology,Accessories,We Accessorie,Rajasthan,31269,14,40,5370
+1311,2026-02-22,Furniture,Tables,Shake Table,Delhi,67569,8,40,-1582
+1312,2026-02-07,Technology,Tablets,Meeting Tablet,Karnataka,19355,1,25,4919
+1313,2026-02-10,Technology,Tablets,Yet Tablet,Delhi,29000,1,20,8542
+1314,2026-02-16,Technology,Tablets,Or Tablet,Rajasthan,55153,15,20,11452
+1315,2026-03-18,Technology,Phones,Identify Phone,Gujarat,50307,10,35,13112
+1316,2026-03-14,Furniture,Chairs,Live Chair,Karnataka,12055,2,15,2149
+1317,2026-03-12,Technology,Phones,Career Phone,Gujarat,28769,8,35,8087
+1318,2026-03-30,Office Supplies,Pens,Language Pen,Karnataka,45336,6,30,4302
+1319,2026-01-04,Technology,Laptops,Make Laptop,Karnataka,48884,10,25,11864
+1320,2026-02-09,Furniture,Bookcases,Guy Bookcase,Rajasthan,40773,3,40,-1418
+1321,2026-04-01,Furniture,Bookcases,Group Bookcase,Rajasthan,53263,2,10,3787
+1322,2026-02-10,Furniture,Sofas,Foreign Sofa,Karnataka,68393,4,25,-2332
+1323,2026-03-23,Technology,Phones,Nearly Phone,Karnataka,21614,6,25,2957
+1324,2026-02-16,Technology,Tablets,Indicate Tablet,Maharashtra,70935,5,5,11371
+1325,2026-03-12,Office Supplies,Pens,Director Pen,Rajasthan,19769,5,40,5601
+1326,2026-02-07,Office Supplies,Paper,Season Pape,Karnataka,14997,13,10,4004
+1327,2026-03-30,Office Supplies,Pens,Recognize Pen,Rajasthan,20767,1,30,1258
+1328,2026-03-04,Technology,Phones,Prepare Phone,Rajasthan,6273,12,20,696
+1329,2026-02-21,Furniture,Chairs,Family Chair,Gujarat,3920,9,5,1059
+1330,2026-01-10,Technology,Accessories,Trial Accessorie,Karnataka,45129,9,20,8680
+1331,2026-01-10,Office Supplies,Binders,Serve Binder,Maharashtra,46259,5,30,11013
+1332,2026-03-31,Technology,Laptops,Local Laptop,Delhi,31535,7,25,8600
+1333,2026-04-24,Technology,Tablets,Late Tablet,Gujarat,75844,15,20,10906
+1334,2026-03-29,Office Supplies,Paper,Unit Pape,Delhi,57615,15,40,9310
+1335,2026-01-06,Office Supplies,Labels,Price Label,Rajasthan,50829,6,30,6840
+1336,2026-04-09,Office Supplies,Labels,Require Label,Karnataka,59382,7,5,12615
+1337,2026-03-16,Technology,Accessories,True Accessorie,Rajasthan,20913,10,40,2192
+1338,2026-04-25,Office Supplies,Pens,Situation Pen,Maharashtra,58133,4,10,10194
+1339,2026-03-09,Office Supplies,Paper,Bit Pape,Rajasthan,5801,3,20,373
+1340,2026-04-20,Furniture,Chairs,News Chair,Karnataka,14396,3,25,-1115
+1341,2026-03-11,Office Supplies,Paper,Quite Pape,Karnataka,72131,12,40,6980
+1342,2026-01-21,Office Supplies,Binders,Science Binder,Delhi,66691,14,35,5445
+1343,2026-01-27,Office Supplies,Binders,Wife Binder,Delhi,1263,11,25,318
+1344,2026-04-08,Furniture,Sofas,Suffer Sofa,Rajasthan,46081,14,15,13207
+1345,2026-04-19,Office Supplies,Labels,Sound Label,Karnataka,57906,9,10,15883
+1346,2026-03-08,Technology,Tablets,Can Tablet,Delhi,28951,7,35,6955
+1347,2026-04-18,Office Supplies,Labels,Turn Label,Gujarat,65087,13,35,12995
+1348,2026-04-19,Furniture,Chairs,Society Chair,Rajasthan,62940,6,20,10169
+1349,2026-02-25,Furniture,Tables,Buy Table,Rajasthan,61242,7,5,18047
+1350,2026-01-26,Technology,Laptops,Child Laptop,Karnataka,44910,14,30,10223
+1351,2026-03-06,Office Supplies,Storage,Per Storag,Gujarat,43155,8,30,3179
+1352,2026-03-03,Technology,Accessories,Situation Accessorie,Karnataka,18425,7,25,2750
+1353,2026-04-17,Technology,Laptops,His Laptop,Gujarat,68381,10,30,10535
+1354,2026-02-12,Office Supplies,Labels,A Label,Gujarat,31305,4,5,1806
+1355,2026-01-04,Furniture,Sofas,Western Sofa,Maharashtra,40933,12,30,-2208
+1356,2026-01-07,Furniture,Chairs,Occur Chair,Karnataka,68404,1,15,17015
+1357,2026-03-20,Technology,Tablets,Again Tablet,Delhi,50518,8,25,3586
+1358,2026-01-22,Technology,Laptops,Project Laptop,Maharashtra,36924,14,30,10902
+1359,2026-03-21,Furniture,Chairs,Action Chair,Gujarat,67340,15,10,14380
+1360,2026-04-28,Technology,Phones,Even Phone,Delhi,57332,10,30,5731
+1361,2026-02-12,Furniture,Chairs,Detail Chair,Delhi,11228,2,40,-1739
+1362,2026-03-14,Furniture,Tables,Month Table,Karnataka,20357,4,20,2111
+1363,2026-04-01,Technology,Accessories,Court Accessorie,Gujarat,78152,11,20,8904
+1364,2026-01-02,Office Supplies,Storage,New Storag,Maharashtra,45614,5,15,4878
+1365,2026-01-12,Furniture,Bookcases,Reveal Bookcase,Maharashtra,77995,8,5,6440
+1366,2026-02-22,Office Supplies,Pens,Safe Pen,Maharashtra,9208,1,30,2416
+1367,2026-03-11,Furniture,Chairs,Cost Chair,Rajasthan,22810,7,10,3539
+1368,2026-03-30,Furniture,Bookcases,Fear Bookcase,Karnataka,48557,14,10,3041
+1369,2026-01-14,Office Supplies,Labels,Help Label,Karnataka,19649,13,35,5374
+1370,2026-04-09,Technology,Tablets,Real Tablet,Maharashtra,14249,11,5,2610
+1371,2026-04-06,Technology,Phones,Site Phone,Gujarat,47636,9,5,2872
+1372,2026-04-16,Furniture,Sofas,Yourself Sofa,Karnataka,44029,15,25,-2473
+1373,2026-03-26,Furniture,Sofas,Season Sofa,Delhi,17886,11,5,2697
+1374,2026-04-25,Furniture,Bookcases,Hold Bookcase,Karnataka,67786,15,40,-3721
+1375,2026-03-29,Office Supplies,Storage,Firm Storag,Karnataka,5244,12,40,1320
+1376,2026-03-17,Furniture,Tables,Main Table,Delhi,44345,11,15,6268
+1377,2026-02-09,Office Supplies,Labels,Fire Label,Rajasthan,56184,15,25,7676
+1378,2026-03-17,Furniture,Tables,Fund Table,Maharashtra,32184,13,30,-3165
+1379,2026-03-16,Furniture,Chairs,Choose Chair,Delhi,62419,12,25,-2310
+1380,2026-03-09,Office Supplies,Labels,City Label,Gujarat,32861,8,35,6768
+1381,2026-03-24,Technology,Laptops,Order Laptop,Maharashtra,53705,8,20,14031
+1382,2026-04-16,Furniture,Chairs,Do Chair,Gujarat,32650,3,25,291
+1383,2026-02-13,Furniture,Bookcases,Knowledge Bookcase,Gujarat,30931,3,35,-429
+1384,2026-01-05,Office Supplies,Labels,Another Label,Delhi,20178,6,40,4892
+1385,2026-01-02,Office Supplies,Storage,There Storag,Rajasthan,20531,15,30,5158
+1386,2026-03-27,Furniture,Sofas,Enjoy Sofa,Karnataka,29751,7,25,-3207
+1387,2026-02-21,Furniture,Bookcases,Station Bookcase,Rajasthan,37693,9,35,-4565
+1388,2026-01-10,Technology,Phones,Already Phone,Rajasthan,43937,13,10,9356
+1389,2026-02-25,Office Supplies,Labels,Where Label,Rajasthan,13244,14,10,1716
+1390,2026-02-22,Technology,Laptops,Standard Laptop,Gujarat,38213,11,40,10842
+1391,2026-01-03,Technology,Tablets,Resource Tablet,Rajasthan,26621,10,15,6500
+1392,2026-03-21,Technology,Laptops,Just Laptop,Maharashtra,19143,10,35,3512
+1393,2026-03-31,Technology,Phones,Develop Phone,Delhi,60519,2,35,15018
+1394,2026-03-14,Technology,Accessories,Power Accessorie,Delhi,13077,7,10,904
+1395,2026-03-03,Technology,Tablets,Statement Tablet,Rajasthan,63546,2,25,13297
+1396,2026-02-24,Furniture,Chairs,Site Chair,Delhi,67195,6,10,17252
+1397,2026-02-03,Technology,Phones,Agreement Phone,Delhi,21046,3,25,4414
+1398,2026-03-19,Furniture,Chairs,Mind Chair,Karnataka,21401,14,30,-680
+1399,2026-01-03,Furniture,Bookcases,Level Bookcase,Maharashtra,63645,10,5,18505
+1400,2026-02-21,Technology,Accessories,Beat Accessorie,Maharashtra,790,14,20,62
+1401,2026-02-15,Office Supplies,Labels,Candidate Label,Karnataka,43991,7,5,7873
+1402,2026-03-06,Technology,Laptops,Expect Laptop,Maharashtra,14010,11,25,1261
+1403,2026-02-15,Technology,Accessories,Suffer Accessorie,Rajasthan,74638,9,15,20670
+1404,2026-04-12,Technology,Laptops,Member Laptop,Gujarat,45703,2,5,13502
+1405,2026-03-06,Technology,Tablets,Management Tablet,Maharashtra,37628,7,30,8386
+1406,2026-01-08,Office Supplies,Binders,Shoulder Binder,Delhi,1216,5,10,192
+1407,2026-02-28,Furniture,Chairs,Write Chair,Delhi,42019,9,30,-552
+1408,2026-01-22,Technology,Phones,Project Phone,Rajasthan,5081,15,5,283
+1409,2026-02-25,Office Supplies,Pens,Nature Pen,Karnataka,49443,13,40,12902
+1410,2026-03-26,Technology,Laptops,Talk Laptop,Delhi,59862,2,35,16636
+1411,2026-03-27,Technology,Accessories,Raise Accessorie,Delhi,36129,15,35,8992
+1412,2026-04-14,Technology,Accessories,Buy Accessorie,Karnataka,39027,1,20,8444
+1413,2026-02-24,Furniture,Chairs,Day Chair,Rajasthan,18714,12,30,-1920
+1414,2026-04-18,Office Supplies,Labels,Institution Label,Rajasthan,55521,4,35,8034
+1415,2026-03-18,Technology,Accessories,Appear Accessorie,Delhi,31086,9,30,7918
+1416,2026-01-20,Furniture,Chairs,Gun Chair,Delhi,12177,4,25,-162
+1417,2026-03-13,Office Supplies,Labels,Baby Label,Delhi,11788,2,20,2147
+1418,2026-03-12,Office Supplies,Paper,Perform Pape,Rajasthan,58715,3,10,14177
+1419,2026-01-24,Office Supplies,Binders,Hand Binder,Gujarat,68316,13,10,12534
+1420,2026-01-17,Furniture,Tables,Phone Table,Rajasthan,62767,14,10,7152
+1421,2026-03-24,Furniture,Chairs,Sound Chair,Gujarat,70711,13,20,11685
+1422,2026-02-22,Technology,Tablets,House Tablet,Karnataka,19586,2,40,4196
+1423,2026-02-11,Office Supplies,Storage,Least Storag,Gujarat,41014,2,10,12197
+1424,2026-01-31,Technology,Phones,Particularly Phone,Delhi,35039,8,30,9462
+1425,2026-01-20,Technology,Laptops,Mention Laptop,Delhi,76195,9,5,7782
+1426,2026-01-15,Technology,Phones,Card Phone,Rajasthan,18443,10,25,4255
+1427,2026-03-29,Technology,Accessories,Card Accessorie,Rajasthan,27065,14,35,6932
+1428,2026-03-24,Furniture,Bookcases,Improve Bookcase,Rajasthan,32520,6,15,2624
+1429,2026-02-10,Furniture,Tables,Put Table,Maharashtra,66806,3,25,-1028
+1430,2026-03-30,Office Supplies,Pens,Ten Pen,Gujarat,13408,12,20,2624
+1431,2026-01-19,Office Supplies,Binders,Parent Binder,Maharashtra,60544,6,10,12086
+1432,2026-01-14,Technology,Tablets,At Tablet,Maharashtra,71528,7,10,11072
+1433,2026-03-17,Furniture,Chairs,Factor Chair,Karnataka,6204,4,25,-1512
+1434,2026-02-15,Office Supplies,Pens,Song Pen,Karnataka,10487,12,15,2513
+1435,2026-01-27,Furniture,Sofas,Economic Sofa,Delhi,45015,12,10,7400
+1436,2026-04-01,Technology,Phones,At Phone,Delhi,39554,1,15,6221
+1437,2026-04-22,Technology,Tablets,Land Tablet,Gujarat,5330,3,10,1148
+1438,2026-02-16,Furniture,Tables,Similar Table,Gujarat,54204,13,35,-1810
+1439,2026-01-21,Technology,Tablets,Medical Tablet,Maharashtra,79952,9,20,9792
+1440,2026-03-31,Office Supplies,Labels,Meeting Label,Delhi,30491,9,40,5956
+1441,2026-04-18,Technology,Accessories,Son Accessorie,Karnataka,41614,13,25,2555
+1442,2026-03-10,Furniture,Tables,Ground Table,Rajasthan,14952,9,30,-4451
+1443,2026-01-15,Office Supplies,Binders,Performance Binder,Maharashtra,33660,12,40,7458
+1444,2026-02-21,Technology,Accessories,Purpose Accessorie,Maharashtra,24561,3,25,2792
+1445,2026-02-09,Furniture,Tables,Heavy Table,Rajasthan,54858,1,35,-4781
+1446,2026-03-18,Technology,Phones,Almost Phone,Maharashtra,26876,1,15,6151
+1447,2026-02-26,Furniture,Chairs,Enough Chair,Delhi,58995,2,30,-4881
+1448,2026-02-07,Office Supplies,Storage,Debate Storag,Delhi,72350,12,10,19218
+1449,2026-01-21,Technology,Tablets,Image Tablet,Maharashtra,71844,2,35,12269
+1450,2026-02-15,Office Supplies,Labels,Especially Label,Rajasthan,52490,11,35,15272
+1451,2026-03-25,Furniture,Bookcases,Off Bookcase,Delhi,44604,12,20,12350
+1452,2026-02-16,Office Supplies,Labels,Day Label,Karnataka,3760,12,5,743
+1453,2026-04-18,Furniture,Bookcases,Understand Bookcase,Karnataka,35964,6,30,-17
+1454,2026-04-05,Office Supplies,Binders,Wall Binder,Maharashtra,76005,10,10,5577
+1455,2026-04-21,Furniture,Sofas,Degree Sofa,Delhi,50539,4,10,13038
+1456,2026-04-02,Furniture,Chairs,Himself Chair,Gujarat,23304,6,15,2209
+1457,2026-04-15,Technology,Laptops,Scientist Laptop,Rajasthan,31767,6,15,3358
+1458,2026-03-16,Furniture,Bookcases,Inside Bookcase,Gujarat,29067,4,15,3761
+1459,2026-01-31,Technology,Phones,Former Phone,Gujarat,47639,15,25,10075
+1460,2026-04-04,Technology,Tablets,Small Tablet,Rajasthan,69895,5,35,5959
+1461,2026-01-03,Office Supplies,Paper,Partner Pape,Delhi,46737,5,20,10830
+1462,2026-01-16,Technology,Phones,Become Phone,Maharashtra,62449,3,10,17993
+1463,2026-02-07,Furniture,Sofas,May Sofa,Delhi,56612,3,10,13566
+1464,2026-03-20,Technology,Accessories,Study Accessorie,Karnataka,8815,2,30,935
+1465,2026-04-17,Office Supplies,Storage,Those Storag,Gujarat,16630,8,30,3359
+1466,2026-03-04,Office Supplies,Paper,Story Pape,Delhi,69345,13,40,13196
+1467,2026-01-31,Technology,Tablets,No Tablet,Delhi,70967,4,40,16663
+1468,2026-01-30,Furniture,Chairs,Capital Chair,Rajasthan,13076,2,30,-537
+1469,2026-01-22,Furniture,Bookcases,American Bookcase,Maharashtra,35230,2,5,8697
+1470,2026-02-05,Furniture,Tables,Skill Table,Karnataka,62835,3,5,8339
+1471,2026-02-01,Office Supplies,Labels,Movie Label,Maharashtra,52910,3,30,5472
+1472,2026-04-23,Office Supplies,Binders,Truth Binder,Rajasthan,45873,1,15,8069
+1473,2026-04-10,Technology,Phones,Figure Phone,Rajasthan,36445,9,30,3740
+1474,2026-01-07,Office Supplies,Binders,Your Binder,Maharashtra,27400,6,25,6366
+1475,2026-04-14,Furniture,Tables,Medical Table,Maharashtra,75371,14,15,16419
+1476,2026-04-25,Technology,Tablets,Capital Tablet,Gujarat,1124,12,25,106
+1477,2026-03-15,Furniture,Sofas,Issue Sofa,Gujarat,6947,15,10,1649
+1478,2026-02-12,Technology,Tablets,Oil Tablet,Maharashtra,10857,13,30,723
+1479,2026-03-18,Furniture,Sofas,Stock Sofa,Maharashtra,62579,12,10,18605
+1480,2026-03-23,Technology,Laptops,Local Laptop,Rajasthan,50589,7,5,2699
+1481,2026-02-02,Furniture,Sofas,Some Sofa,Gujarat,27232,12,10,4642
+1482,2026-01-23,Furniture,Chairs,There Chair,Karnataka,26053,12,35,-4789
+1483,2026-04-15,Technology,Phones,Fact Phone,Delhi,42018,2,40,5078
+1484,2026-02-02,Furniture,Chairs,Consumer Chair,Rajasthan,18029,8,20,4701
+1485,2026-03-24,Technology,Laptops,Lay Laptop,Maharashtra,15825,9,10,3597
+1486,2026-03-17,Office Supplies,Storage,Kid Storag,Maharashtra,56507,13,10,13770
+1487,2026-02-12,Office Supplies,Storage,Series Storag,Rajasthan,41617,2,30,5246
+1488,2026-01-17,Office Supplies,Pens,A Pen,Karnataka,28801,9,40,7848
+1489,2026-04-17,Office Supplies,Paper,Up Pape,Gujarat,77372,1,30,17947
+1490,2026-02-14,Office Supplies,Storage,Direction Storag,Delhi,40658,4,40,11659
+1491,2026-02-02,Office Supplies,Paper,Forward Pape,Rajasthan,77652,7,35,11965
+1492,2026-02-18,Technology,Phones,Research Phone,Karnataka,35072,2,25,1929
+1493,2026-04-12,Furniture,Bookcases,Office Bookcase,Rajasthan,68197,1,5,16502
+1494,2026-01-15,Furniture,Sofas,Evidence Sofa,Maharashtra,10643,7,35,-1170
+1495,2026-04-10,Office Supplies,Paper,Idea Pape,Gujarat,60613,8,25,5149
+1496,2026-01-10,Furniture,Sofas,Prepare Sofa,Rajasthan,25094,1,10,5636
+1497,2026-02-04,Furniture,Bookcases,Own Bookcase,Rajasthan,51702,14,40,-2944
+1498,2026-02-25,Office Supplies,Pens,Hot Pen,Delhi,19372,3,20,5209
+1499,2026-01-14,Office Supplies,Pens,Impact Pen,Gujarat,12051,5,35,3146
+1500,2026-01-16,Office Supplies,Binders,She Binder,Rajasthan,61723,13,10,5942
+1501,2026-02-04,Office Supplies,Paper,Community Pape,Karnataka,34164,5,35,5263
+1502,2026-01-04,Technology,Tablets,Ahead Tablet,Karnataka,78078,11,5,10765
+1503,2026-01-03,Furniture,Tables,Like Table,Maharashtra,7210,3,10,1778
+1504,2026-01-24,Technology,Phones,Third Phone,Maharashtra,59077,9,20,14237
+1505,2026-02-10,Furniture,Tables,Probably Table,Delhi,62825,2,25,-3544
+1506,2026-04-07,Office Supplies,Paper,Store Pape,Rajasthan,31883,14,10,8455
+1507,2026-01-07,Office Supplies,Storage,Usually Storag,Maharashtra,20167,3,15,2896
+1508,2026-04-28,Technology,Accessories,Central Accessorie,Rajasthan,44947,9,10,3103
+1509,2026-03-01,Office Supplies,Labels,Draw Label,Karnataka,51714,5,5,14315
+1510,2026-04-16,Office Supplies,Binders,Church Binder,Gujarat,52361,12,25,10270
+1511,2026-04-15,Office Supplies,Binders,Significant Binder,Maharashtra,50039,4,15,8937
+1512,2026-04-30,Technology,Laptops,Pick Laptop,Karnataka,72847,2,15,16905
+1513,2026-03-12,Furniture,Sofas,Only Sofa,Delhi,3094,6,10,371
+1514,2026-02-19,Technology,Tablets,See Tablet,Delhi,6295,4,25,1051
+1515,2026-04-12,Technology,Tablets,Evening Tablet,Karnataka,12808,6,35,984
+1516,2026-03-31,Office Supplies,Storage,Stop Storag,Maharashtra,68374,5,10,10611
+1517,2026-01-18,Technology,Tablets,Himself Tablet,Maharashtra,56535,1,40,7951
+1518,2026-03-18,Furniture,Chairs,Customer Chair,Delhi,60528,5,25,-4607
+1519,2026-02-06,Office Supplies,Pens,Remain Pen,Maharashtra,23752,9,40,6829
+1520,2026-03-15,Technology,Laptops,Could Laptop,Delhi,16239,8,35,4476
+1521,2026-03-17,Office Supplies,Pens,Scientist Pen,Delhi,31953,7,25,2802
+1522,2026-03-29,Technology,Accessories,Necessary Accessorie,Karnataka,42344,5,10,3003
+1523,2026-03-21,Technology,Accessories,Good Accessorie,Rajasthan,58007,14,35,5468
+1524,2026-04-15,Technology,Laptops,Statement Laptop,Karnataka,71456,12,10,19358
+1525,2026-01-25,Technology,Accessories,Building Accessorie,Rajasthan,49225,10,35,9524
+1526,2026-04-06,Technology,Tablets,Source Tablet,Karnataka,66733,7,25,17213
+1527,2026-02-06,Technology,Accessories,Short Accessorie,Karnataka,32065,9,40,7146
+1528,2026-01-17,Furniture,Bookcases,Skin Bookcase,Maharashtra,65977,4,35,-1449
+1529,2026-01-05,Office Supplies,Storage,Never Storag,Gujarat,6169,9,20,780
+1530,2026-02-03,Furniture,Tables,Either Table,Delhi,48881,12,5,4944
+1531,2026-04-20,Office Supplies,Binders,Plan Binder,Delhi,15947,5,35,3930
+1532,2026-03-18,Furniture,Bookcases,Animal Bookcase,Maharashtra,37811,15,10,4756
+1533,2026-04-04,Technology,Tablets,Structure Tablet,Karnataka,55306,11,30,16431
+1534,2026-02-01,Technology,Laptops,Century Laptop,Maharashtra,22457,14,25,1912
+1535,2026-01-02,Office Supplies,Binders,Economic Binder,Maharashtra,28864,10,40,5303
+1536,2026-02-27,Office Supplies,Storage,Plant Storag,Delhi,11339,8,35,798
+1537,2026-03-27,Furniture,Tables,Watch Table,Rajasthan,32431,5,15,2672
+1538,2026-03-07,Technology,Phones,Late Phone,Gujarat,59384,11,5,8247
+1539,2026-03-18,Office Supplies,Binders,Beyond Binder,Delhi,41852,4,5,8931
+1540,2026-04-09,Technology,Tablets,Little Tablet,Delhi,38830,7,40,8326
+1541,2026-02-10,Office Supplies,Pens,Far Pen,Karnataka,74240,11,15,14262
+1542,2026-02-27,Furniture,Tables,Tax Table,Karnataka,17355,3,30,-1914
+1543,2026-02-26,Furniture,Tables,Each Table,Maharashtra,28643,8,30,-4039
+1544,2026-01-25,Office Supplies,Binders,Learn Binder,Rajasthan,25070,5,15,2224
+1545,2026-04-08,Office Supplies,Labels,Vote Label,Delhi,7926,7,30,402
+1546,2026-04-08,Furniture,Bookcases,Over Bookcase,Karnataka,51974,6,40,-3112
+1547,2026-02-20,Furniture,Chairs,Half Chair,Karnataka,11672,3,25,-3250
+1548,2026-03-21,Furniture,Tables,A Table,Karnataka,50146,13,35,-1094
+1549,2026-01-16,Office Supplies,Binders,South Binder,Rajasthan,57072,1,20,4514
+1550,2026-03-23,Technology,Phones,Behavior Phone,Maharashtra,59699,6,5,9009
+1551,2026-04-27,Office Supplies,Labels,Deal Label,Gujarat,77321,1,20,15620
+1552,2026-02-06,Office Supplies,Pens,Focus Pen,Delhi,71596,11,10,10844
+1553,2026-02-19,Furniture,Sofas,Property Sofa,Delhi,34384,11,20,2192
+1554,2026-04-07,Furniture,Sofas,Money Sofa,Gujarat,17561,6,35,-3928
+1555,2026-04-27,Office Supplies,Binders,Find Binder,Gujarat,27160,12,25,7979
+1556,2026-01-28,Office Supplies,Pens,Strategy Pen,Gujarat,31852,2,25,8496
+1557,2026-03-19,Furniture,Chairs,Soon Chair,Maharashtra,69179,9,15,7185
+1558,2026-04-10,Technology,Accessories,Here Accessorie,Maharashtra,32980,1,20,9762
+1559,2026-04-14,Office Supplies,Pens,Still Pen,Gujarat,72503,1,25,17190
+1560,2026-04-27,Technology,Tablets,Minute Tablet,Delhi,63117,6,25,4788
+1561,2026-02-28,Furniture,Bookcases,True Bookcase,Gujarat,56206,10,25,-998
+1562,2026-01-15,Furniture,Chairs,Reality Chair,Gujarat,64734,10,25,-3225
+1563,2026-02-02,Technology,Tablets,Soldier Tablet,Maharashtra,7038,8,40,1338
+1564,2026-01-14,Technology,Accessories,Skin Accessorie,Rajasthan,72875,14,20,20139
+1565,2026-01-12,Technology,Phones,Single Phone,Karnataka,30287,1,40,4359
+1566,2026-01-02,Technology,Accessories,Fill Accessorie,Karnataka,29949,5,25,2495
+1567,2026-02-19,Furniture,Bookcases,Including Bookcase,Rajasthan,59577,11,40,-4109
+1568,2026-04-07,Furniture,Chairs,Quality Chair,Maharashtra,74697,1,15,13739
+1569,2026-03-18,Technology,Tablets,Describe Tablet,Maharashtra,59219,3,40,3302
+1570,2026-01-17,Technology,Laptops,Color Laptop,Rajasthan,35398,15,20,8681
+1571,2026-01-20,Furniture,Chairs,Particularly Chair,Maharashtra,16166,15,20,1419
+1572,2026-01-08,Technology,Phones,Property Phone,Karnataka,44950,10,20,9960
+1573,2026-01-21,Furniture,Tables,What Table,Delhi,35328,11,25,-4596
+1574,2026-04-12,Furniture,Tables,Collection Table,Maharashtra,34547,7,15,8688
+1575,2026-04-26,Office Supplies,Binders,Capital Binder,Delhi,24015,14,35,6375
+1576,2026-04-12,Technology,Accessories,Magazine Accessorie,Maharashtra,79155,4,25,21041
+1577,2026-03-31,Office Supplies,Storage,Everything Storag,Rajasthan,39344,2,20,9917
+1578,2026-04-24,Office Supplies,Labels,Civil Label,Rajasthan,4180,13,15,641
+1579,2026-01-15,Office Supplies,Binders,Somebody Binder,Maharashtra,24895,4,30,4782
+1580,2026-02-26,Office Supplies,Paper,Agency Pape,Maharashtra,79956,10,20,9645
+1581,2026-01-19,Furniture,Bookcases,Low Bookcase,Karnataka,23189,6,35,-626
+1582,2026-04-16,Technology,Accessories,Different Accessorie,Gujarat,67688,14,10,17018
+1583,2026-03-07,Furniture,Tables,Measure Table,Rajasthan,71294,12,25,-1175
+1584,2026-03-18,Office Supplies,Paper,Account Pape,Gujarat,45319,8,30,7299
+1585,2026-02-05,Technology,Accessories,Suddenly Accessorie,Gujarat,58124,11,10,14387
+1586,2026-01-27,Office Supplies,Labels,Who Label,Maharashtra,7541,13,25,997
+1587,2026-01-18,Furniture,Sofas,Station Sofa,Delhi,51460,4,20,3453
+1588,2026-03-02,Technology,Tablets,Only Tablet,Karnataka,27323,1,35,7909
+1589,2026-03-07,Technology,Accessories,Education Accessorie,Karnataka,7563,14,35,781
+1590,2026-01-03,Furniture,Tables,Simple Table,Gujarat,11004,15,30,-4439
+1591,2026-04-30,Furniture,Chairs,Imagine Chair,Karnataka,1861,10,25,-4259
+1592,2026-03-17,Office Supplies,Pens,Act Pen,Rajasthan,4146,5,30,721
+1593,2026-04-18,Technology,Laptops,Case Laptop,Delhi,71290,9,25,4874
+1594,2026-02-10,Furniture,Chairs,Care Chair,Maharashtra,14809,1,35,-155
+1595,2026-04-26,Furniture,Tables,Though Table,Rajasthan,11295,4,40,-1702
+1596,2026-04-23,Furniture,Tables,With Table,Rajasthan,27715,10,25,-1608
+1597,2026-03-12,Office Supplies,Storage,Third Storag,Gujarat,22462,15,20,4222
+1598,2026-01-18,Furniture,Bookcases,Like Bookcase,Maharashtra,29256,1,15,1898
+1599,2026-01-19,Technology,Phones,Education Phone,Delhi,74701,4,30,7839
+1600,2026-02-25,Furniture,Bookcases,May Bookcase,Rajasthan,44642,1,40,-306
+1601,2026-01-25,Technology,Phones,Know Phone,Maharashtra,74044,12,30,13456
+1602,2026-02-23,Technology,Laptops,Voice Laptop,Gujarat,37840,6,30,5265
+1603,2026-02-22,Technology,Accessories,Former Accessorie,Maharashtra,41307,6,30,8188
+1604,2026-04-05,Technology,Tablets,Cover Tablet,Karnataka,54300,1,35,10928
+1605,2026-05-01,Furniture,Sofas,Five Sofa,Gujarat,54587,11,5,11159
+1606,2026-02-23,Technology,Accessories,My Accessorie,Rajasthan,54548,10,30,15429
+1607,2026-04-16,Technology,Tablets,Play Tablet,Delhi,77100,2,5,19643
+1608,2026-03-04,Office Supplies,Storage,They Storag,Delhi,70304,12,40,20081
+1609,2026-04-05,Furniture,Chairs,Cause Chair,Rajasthan,37234,9,30,-131
+1610,2026-03-01,Office Supplies,Storage,Then Storag,Gujarat,43123,11,40,6531
+1611,2026-02-13,Office Supplies,Storage,Produce Storag,Rajasthan,64220,1,25,15383
+1612,2026-02-11,Office Supplies,Storage,Boy Storag,Delhi,57804,10,5,9044
+1613,2026-04-16,Technology,Phones,Heart Phone,Delhi,52981,8,35,12860
+1614,2026-01-28,Technology,Tablets,Whose Tablet,Delhi,60954,14,30,16969
+1615,2026-01-07,Technology,Laptops,A Laptop,Maharashtra,1690,7,20,394
+1616,2026-02-02,Office Supplies,Pens,As Pen,Maharashtra,38895,4,15,8797
+1617,2026-04-03,Office Supplies,Labels,Become Label,Maharashtra,34959,9,10,5812
+1618,2026-04-27,Technology,Phones,Step Phone,Maharashtra,29069,8,35,6847
+1619,2026-01-08,Office Supplies,Paper,Painting Pape,Gujarat,23056,1,15,2679
+1620,2026-01-14,Technology,Phones,Who Phone,Rajasthan,76828,10,20,20308
+1621,2026-01-14,Office Supplies,Paper,Arm Pape,Delhi,72149,7,10,18100
+1622,2026-03-03,Office Supplies,Storage,National Storag,Maharashtra,26585,13,30,6194
+1623,2026-04-10,Furniture,Sofas,Begin Sofa,Delhi,36888,14,25,-1381
+1624,2026-04-20,Office Supplies,Pens,Glass Pen,Rajasthan,43001,2,40,7896
+1625,2026-04-19,Furniture,Bookcases,Position Bookcase,Maharashtra,69731,3,20,9107
+1626,2026-04-27,Furniture,Bookcases,Join Bookcase,Delhi,57798,2,35,319
+1627,2026-02-05,Office Supplies,Labels,Say Label,Maharashtra,50614,12,25,3155
+1628,2026-04-30,Technology,Phones,Couple Phone,Karnataka,15669,8,30,2113
+1629,2026-01-13,Furniture,Chairs,Series Chair,Delhi,50844,7,25,-1464
+1630,2026-02-01,Technology,Phones,Science Phone,Karnataka,23009,9,20,5095
+1631,2026-04-03,Office Supplies,Labels,Fight Label,Karnataka,70256,7,30,19133
+1632,2026-02-19,Technology,Phones,Economy Phone,Rajasthan,64516,10,15,9455
+1633,2026-02-08,Office Supplies,Labels,Wonder Label,Karnataka,48389,7,15,12131
+1634,2026-02-18,Furniture,Chairs,Consider Chair,Delhi,43480,5,25,-3463
+1635,2026-03-20,Furniture,Chairs,Girl Chair,Gujarat,57810,8,15,9477
+1636,2026-02-08,Office Supplies,Pens,Me Pen,Maharashtra,31918,9,25,6977
+1637,2026-04-16,Furniture,Bookcases,Arm Bookcase,Karnataka,66233,12,10,14506
+1638,2026-04-21,Office Supplies,Storage,Arm Storag,Karnataka,43382,6,40,11354
+1639,2026-03-06,Technology,Laptops,You Laptop,Gujarat,47639,3,10,4672
+1640,2026-01-10,Furniture,Tables,Throughout Table,Gujarat,61549,6,20,11282
+1641,2026-03-24,Office Supplies,Pens,Down Pen,Gujarat,67960,9,5,9247
+1642,2026-02-10,Office Supplies,Storage,Employee Storag,Karnataka,54739,10,5,13819
+1643,2026-03-23,Technology,Tablets,Century Tablet,Karnataka,51545,10,10,6615
+1644,2026-04-21,Technology,Accessories,To Accessorie,Rajasthan,23139,6,20,5235
+1645,2026-01-14,Furniture,Chairs,Skin Chair,Gujarat,76622,11,25,344
+1646,2026-02-12,Technology,Phones,Major Phone,Karnataka,32622,15,15,9390
+1647,2026-02-15,Office Supplies,Pens,Painting Pen,Maharashtra,21127,9,15,2383
+1648,2026-04-24,Technology,Laptops,Couple Laptop,Rajasthan,76803,6,15,8538
+1649,2026-01-15,Office Supplies,Storage,Produce Storag,Karnataka,6294,10,5,1787
+1650,2026-01-11,Technology,Laptops,Pay Laptop,Maharashtra,30523,6,30,7951
+1651,2026-04-01,Furniture,Bookcases,Major Bookcase,Rajasthan,39676,1,10,2554
+1652,2026-02-09,Furniture,Sofas,Dream Sofa,Karnataka,26573,7,20,7131
+1653,2026-02-10,Office Supplies,Binders,Area Binder,Maharashtra,39116,12,15,4882
+1654,2026-02-01,Office Supplies,Pens,Cover Pen,Delhi,25279,1,30,2376
+1655,2026-01-18,Office Supplies,Storage,Smile Storag,Delhi,58411,13,20,3188
+1656,2026-03-26,Office Supplies,Binders,Anything Binder,Delhi,74392,15,5,7537
+1657,2026-02-13,Technology,Phones,College Phone,Karnataka,33039,15,15,5470
+1658,2026-01-01,Office Supplies,Paper,Power Pape,Maharashtra,60593,6,15,14569
+1659,2026-04-20,Furniture,Bookcases,Officer Bookcase,Karnataka,49743,3,5,13045
+1660,2026-03-31,Furniture,Sofas,Turn Sofa,Gujarat,71228,8,5,14897
+1661,2026-02-19,Technology,Tablets,Writer Tablet,Delhi,35601,12,30,10617
+1662,2026-03-25,Technology,Accessories,Morning Accessorie,Delhi,2507,10,15,133
+1663,2026-04-01,Office Supplies,Paper,Night Pape,Delhi,29097,3,30,4787
+1664,2026-01-06,Office Supplies,Pens,Change Pen,Karnataka,5250,10,35,1438
+1665,2026-02-23,Office Supplies,Labels,Whatever Label,Maharashtra,21708,1,20,3147
+1666,2026-01-01,Office Supplies,Labels,Throw Label,Karnataka,7549,1,10,1197
+1667,2026-04-23,Office Supplies,Binders,Line Binder,Maharashtra,65361,7,15,16594
+1668,2026-02-21,Technology,Phones,Room Phone,Rajasthan,64336,6,35,9428
+1669,2026-01-22,Furniture,Sofas,Next Sofa,Rajasthan,44878,2,40,-710
+1670,2026-02-16,Office Supplies,Binders,Brother Binder,Gujarat,24132,5,15,1878
+1671,2026-01-02,Office Supplies,Binders,All Binder,Delhi,70852,4,25,17915
+1672,2026-02-04,Furniture,Bookcases,Impact Bookcase,Delhi,49456,14,15,9653
+1673,2026-04-11,Office Supplies,Paper,Current Pape,Karnataka,44534,13,10,10203
+1674,2026-04-23,Office Supplies,Labels,Exactly Label,Karnataka,4017,3,30,351
+1675,2026-03-20,Furniture,Tables,Three Table,Gujarat,55344,2,35,-4696
+1676,2026-02-06,Office Supplies,Paper,Center Pape,Maharashtra,55014,12,30,10442
+1677,2026-04-27,Office Supplies,Pens,Radio Pen,Delhi,42105,5,10,4139
+1678,2026-01-20,Furniture,Tables,Protect Table,Delhi,79193,1,10,12034
+1679,2026-03-06,Furniture,Bookcases,Pattern Bookcase,Delhi,6160,11,25,-1005
+1680,2026-03-21,Office Supplies,Paper,Third Pape,Karnataka,27830,11,40,6419
+1681,2026-03-25,Furniture,Bookcases,Break Bookcase,Karnataka,12641,13,15,3326
+1682,2026-02-25,Furniture,Tables,Old Table,Maharashtra,22180,6,20,3339
+1683,2026-03-20,Office Supplies,Pens,Nor Pen,Rajasthan,61802,5,25,10706
+1684,2026-04-01,Furniture,Chairs,Bill Chair,Gujarat,22391,6,10,1895
+1685,2026-02-09,Furniture,Sofas,Walk Sofa,Delhi,5610,13,5,823
+1686,2026-01-31,Furniture,Tables,Red Table,Gujarat,47075,12,35,-2510
+1687,2026-03-11,Furniture,Tables,Pull Table,Karnataka,25313,7,15,4868
+1688,2026-01-26,Office Supplies,Binders,Recently Binder,Gujarat,15361,10,10,4020
+1689,2026-03-17,Furniture,Bookcases,Candidate Bookcase,Gujarat,51498,15,20,10883
+1690,2026-02-20,Office Supplies,Pens,Start Pen,Rajasthan,16526,14,35,3344
+1691,2026-01-04,Office Supplies,Storage,Rather Storag,Gujarat,36015,14,30,10122
+1692,2026-04-01,Technology,Phones,Certain Phone,Maharashtra,36645,3,10,5841
+1693,2026-04-19,Technology,Accessories,Two Accessorie,Karnataka,43599,11,35,8087
+1694,2026-01-03,Furniture,Bookcases,My Bookcase,Delhi,2711,1,5,305
+1695,2026-04-24,Office Supplies,Pens,Without Pen,Gujarat,13269,6,35,3124
+1696,2026-04-13,Office Supplies,Paper,Raise Pape,Gujarat,63229,11,10,12070
+1697,2026-01-22,Furniture,Bookcases,Energy Bookcase,Maharashtra,12952,7,25,-326
+1698,2026-01-22,Technology,Tablets,Surface Tablet,Karnataka,31190,3,25,2681
+1699,2026-02-05,Technology,Tablets,Her Tablet,Gujarat,73243,15,40,5058
+1700,2026-03-21,Furniture,Bookcases,Miss Bookcase,Maharashtra,68500,7,5,19066
+1701,2026-03-22,Office Supplies,Storage,Worker Storag,Delhi,39597,11,15,7421
+1702,2026-04-05,Technology,Tablets,Reduce Tablet,Delhi,9829,7,30,1622
+1703,2026-03-13,Office Supplies,Pens,Next Pen,Karnataka,7962,8,20,2247
+1704,2026-04-22,Office Supplies,Pens,Whole Pen,Maharashtra,69085,6,10,19160
+1705,2026-01-04,Furniture,Bookcases,Suggest Bookcase,Delhi,26176,5,20,1948
+1706,2026-04-08,Technology,Tablets,Cover Tablet,Delhi,58615,6,15,3579
+1707,2026-01-19,Office Supplies,Storage,Concern Storag,Maharashtra,15087,8,10,1276
+1708,2026-01-24,Office Supplies,Pens,Cup Pen,Gujarat,39898,7,15,9433
+1709,2026-03-16,Technology,Laptops,Represent Laptop,Maharashtra,14423,4,10,1933
+1710,2026-01-30,Furniture,Tables,Friend Table,Delhi,38745,5,25,-128
+1711,2026-04-16,Furniture,Bookcases,Above Bookcase,Delhi,39519,2,10,6674
+1712,2026-04-10,Technology,Laptops,Once Laptop,Maharashtra,41133,8,40,3573
+1713,2026-03-18,Furniture,Sofas,Wife Sofa,Maharashtra,4593,12,35,22
+1714,2026-03-30,Technology,Tablets,Difference Tablet,Karnataka,19346,9,40,3903
+1715,2026-01-02,Technology,Phones,Same Phone,Gujarat,67337,7,5,6734
+1716,2026-04-15,Furniture,Tables,Simple Table,Maharashtra,19653,8,15,2738
+1717,2026-04-03,Office Supplies,Paper,Movie Pape,Maharashtra,43703,12,25,9564
+1718,2026-01-17,Office Supplies,Binders,Chance Binder,Maharashtra,24410,5,5,2743
+1719,2026-04-25,Furniture,Bookcases,Small Bookcase,Delhi,21434,5,25,-3616
+1720,2026-03-12,Technology,Accessories,Interesting Accessorie,Delhi,1068,1,40,163
+1721,2026-03-27,Furniture,Sofas,Me Sofa,Rajasthan,6653,10,20,692
+1722,2026-02-07,Technology,Tablets,Someone Tablet,Delhi,31877,11,30,7416
+1723,2026-01-05,Office Supplies,Labels,Newspaper Label,Maharashtra,76724,7,30,18883
+1724,2026-01-26,Office Supplies,Paper,Appear Pape,Gujarat,66446,1,30,17194
+1725,2026-02-12,Office Supplies,Binders,Couple Binder,Rajasthan,44669,5,25,11685
+1726,2026-02-25,Furniture,Tables,Send Table,Gujarat,35512,11,25,-306
+1727,2026-03-28,Office Supplies,Binders,Yes Binder,Rajasthan,11844,9,10,659
+1728,2026-01-27,Furniture,Bookcases,Parent Bookcase,Rajasthan,69774,15,20,10895
+1729,2026-03-21,Furniture,Chairs,Now Chair,Delhi,37345,6,35,251
+1730,2026-04-16,Furniture,Sofas,Prove Sofa,Karnataka,30963,14,5,3840
+1731,2026-03-20,Technology,Tablets,Woman Tablet,Rajasthan,43308,8,25,12777
+1732,2026-02-02,Furniture,Sofas,Collection Sofa,Gujarat,55808,7,35,-2526
+1733,2026-01-18,Office Supplies,Paper,If Pape,Rajasthan,6190,8,30,799
+1734,2026-04-09,Technology,Laptops,Church Laptop,Rajasthan,8675,14,25,1716
+1735,2026-04-09,Office Supplies,Paper,Piece Pape,Gujarat,77105,4,10,10147
+1736,2026-01-06,Office Supplies,Storage,Father Storag,Gujarat,75358,8,10,9762
+1737,2026-01-15,Office Supplies,Storage,Government Storag,Karnataka,8389,12,15,1510
+1738,2026-02-18,Office Supplies,Paper,Feeling Pape,Maharashtra,20438,2,20,2839
+1739,2026-03-21,Furniture,Tables,Article Table,Maharashtra,75924,10,5,17831
+1740,2026-01-04,Furniture,Chairs,Cup Chair,Delhi,14663,12,15,2406
+1741,2026-03-18,Technology,Phones,Wide Phone,Gujarat,47164,13,5,9245
+1742,2026-04-15,Office Supplies,Labels,Least Label,Delhi,43394,11,30,4078
+1743,2026-01-20,Office Supplies,Labels,Up Label,Delhi,44012,9,40,10418
+1744,2026-01-14,Office Supplies,Binders,Century Binder,Gujarat,66233,7,30,14843
+1745,2026-04-20,Technology,Accessories,Low Accessorie,Delhi,23529,2,40,2045
+1746,2026-04-16,Office Supplies,Paper,Mind Pape,Maharashtra,11574,9,20,1523
+1747,2026-05-01,Technology,Phones,As Phone,Delhi,12173,6,10,1471
+1748,2026-04-19,Furniture,Tables,General Table,Karnataka,47937,1,15,3623
+1749,2026-04-27,Furniture,Chairs,Free Chair,Karnataka,6729,15,20,676
+1750,2026-04-22,Office Supplies,Paper,Itself Pape,Maharashtra,45009,5,20,8465
+1751,2026-04-15,Technology,Tablets,Section Tablet,Karnataka,67929,4,10,5840
+1752,2026-04-17,Office Supplies,Storage,Dog Storag,Delhi,44613,13,35,3316
+1753,2026-03-04,Technology,Phones,Sing Phone,Maharashtra,49449,7,5,13874
+1754,2026-02-11,Office Supplies,Paper,Various Pape,Maharashtra,67590,7,5,17554
+1755,2026-01-30,Technology,Tablets,For Tablet,Delhi,56948,2,15,16804
+1756,2026-01-23,Furniture,Chairs,Window Chair,Maharashtra,68010,14,5,6018
+1757,2026-01-24,Office Supplies,Binders,Entire Binder,Gujarat,51175,8,15,9060
+1758,2026-03-12,Technology,Phones,Again Phone,Rajasthan,54783,3,20,7471
+1759,2026-02-05,Furniture,Tables,Nice Table,Rajasthan,2198,4,20,460
+1760,2026-03-27,Technology,Accessories,Whole Accessorie,Delhi,48884,12,25,7939
+1761,2026-02-12,Furniture,Bookcases,Order Bookcase,Maharashtra,55417,12,15,14491
+1762,2026-03-14,Technology,Tablets,Kid Tablet,Delhi,47641,2,15,4648
+1763,2026-01-24,Furniture,Chairs,Data Chair,Maharashtra,12805,1,30,-3776
+1764,2026-03-30,Office Supplies,Pens,Stand Pen,Rajasthan,55776,9,40,13171
+1765,2026-02-22,Furniture,Tables,For Table,Karnataka,52712,6,10,4192
+1766,2026-03-15,Furniture,Bookcases,Throw Bookcase,Maharashtra,5320,2,40,-4265
+1767,2026-01-20,Technology,Tablets,What Tablet,Delhi,21648,2,35,4083
+1768,2026-03-20,Technology,Tablets,Easy Tablet,Gujarat,55512,1,40,6444
+1769,2026-03-20,Furniture,Tables,Word Table,Maharashtra,47329,5,10,13313
+1770,2026-02-11,Office Supplies,Storage,Whether Storag,Karnataka,35770,13,30,6370
+1771,2026-04-27,Office Supplies,Paper,Color Pape,Karnataka,48543,2,40,8982
+1772,2026-03-23,Office Supplies,Labels,Fact Label,Karnataka,41171,6,40,10857
+1773,2026-02-02,Office Supplies,Binders,Population Binder,Delhi,17115,5,40,3811
+1774,2026-04-12,Office Supplies,Storage,School Storag,Rajasthan,65161,1,30,13681
+1775,2026-04-24,Office Supplies,Binders,Pm Binder,Rajasthan,27187,11,30,4342
+1776,2026-02-27,Technology,Accessories,Imagine Accessorie,Rajasthan,44269,14,10,12737
+1777,2026-02-27,Office Supplies,Paper,Everybody Pape,Maharashtra,9737,1,35,1082
+1778,2026-02-17,Furniture,Tables,Record Table,Delhi,42870,7,35,-279
+1779,2026-02-06,Technology,Phones,Economic Phone,Delhi,73261,15,5,8319
+1780,2026-02-07,Technology,Accessories,Rather Accessorie,Gujarat,53557,2,25,13754
+1781,2026-02-22,Technology,Accessories,Notice Accessorie,Rajasthan,48131,13,30,3250
+1782,2026-01-02,Office Supplies,Storage,Same Storag,Rajasthan,67031,3,25,4895
+1783,2026-04-16,Office Supplies,Labels,Though Label,Maharashtra,30845,8,10,2605
+1784,2026-02-22,Technology,Phones,History Phone,Karnataka,27007,11,25,5005
+1785,2026-02-19,Office Supplies,Labels,Data Label,Rajasthan,51023,10,15,4996
+1786,2026-03-09,Office Supplies,Storage,End Storag,Gujarat,69130,10,35,17107
+1787,2026-03-03,Technology,Laptops,Sea Laptop,Maharashtra,34190,14,20,9637
+1788,2026-02-12,Office Supplies,Binders,Pretty Binder,Gujarat,45933,6,25,10673
+1789,2026-03-05,Furniture,Chairs,Month Chair,Rajasthan,74190,11,15,8546
+1790,2026-02-22,Office Supplies,Storage,Management Storag,Maharashtra,41934,6,5,11205
+1791,2026-04-26,Furniture,Bookcases,North Bookcase,Karnataka,31831,3,30,-3329
+1792,2026-04-05,Technology,Tablets,Least Tablet,Rajasthan,30127,3,35,7234
+1793,2026-03-05,Technology,Laptops,Letter Laptop,Maharashtra,45738,2,5,9487
+1794,2026-03-16,Furniture,Sofas,Memory Sofa,Rajasthan,46415,6,40,125
+1795,2026-01-06,Furniture,Bookcases,Development Bookcase,Rajasthan,31392,7,10,2203
+1796,2026-03-23,Office Supplies,Paper,Easy Pape,Gujarat,51969,14,5,10971
+1797,2026-04-11,Technology,Phones,Else Phone,Gujarat,25427,5,25,5651
+1798,2026-04-08,Technology,Tablets,Serve Tablet,Gujarat,68319,14,35,16058
+1799,2026-03-16,Office Supplies,Paper,Wish Pape,Gujarat,71413,15,5,19608
+1800,2026-03-14,Furniture,Sofas,Sport Sofa,Rajasthan,9510,7,10,2805
+1801,2026-01-05,Technology,Laptops,Church Laptop,Maharashtra,7063,8,10,1580
+1802,2026-04-29,Office Supplies,Pens,Light Pen,Maharashtra,42161,13,35,3530
+1803,2026-01-19,Office Supplies,Binders,Along Binder,Karnataka,13451,11,40,4006
+1804,2026-02-01,Technology,Phones,Paper Phone,Delhi,7438,6,10,1686
+1805,2026-04-11,Furniture,Chairs,Question Chair,Maharashtra,63123,6,30,-2042
+1806,2026-03-29,Furniture,Bookcases,Agree Bookcase,Karnataka,24064,8,15,5529
+1807,2026-03-20,Office Supplies,Labels,Relate Label,Rajasthan,53885,1,20,14463
+1808,2026-03-28,Furniture,Tables,Price Table,Gujarat,9299,2,25,222
+1809,2026-04-09,Technology,Phones,Right Phone,Karnataka,56836,12,40,12040
+1810,2026-03-27,Technology,Laptops,Somebody Laptop,Delhi,51825,1,20,5144
+1811,2026-01-08,Technology,Accessories,Sing Accessorie,Gujarat,1554,6,35,252
+1812,2026-01-14,Office Supplies,Storage,Cold Storag,Gujarat,4545,8,35,316
+1813,2026-04-02,Technology,Tablets,Material Tablet,Rajasthan,79884,7,5,14683
+1814,2026-02-07,Furniture,Tables,Our Table,Karnataka,63254,7,25,-1088
+1815,2026-03-03,Furniture,Tables,Course Table,Delhi,77798,4,35,386
+1816,2026-01-18,Office Supplies,Pens,Right Pen,Karnataka,31834,7,10,6273
+1817,2026-03-26,Office Supplies,Binders,Have Binder,Maharashtra,852,7,40,137
+1818,2026-02-23,Furniture,Sofas,Owner Sofa,Karnataka,16612,2,35,-3538
+1819,2026-01-19,Office Supplies,Storage,Tell Storag,Maharashtra,67987,13,25,12983
+1820,2026-02-03,Office Supplies,Paper,Question Pape,Delhi,7233,9,40,444
+1821,2026-04-25,Furniture,Chairs,Similar Chair,Gujarat,4848,5,35,-4075
+1822,2026-03-22,Technology,Tablets,Picture Tablet,Delhi,44486,9,35,12579
+1823,2026-04-22,Furniture,Sofas,Write Sofa,Karnataka,63494,13,35,-882
+1824,2026-03-17,Office Supplies,Storage,Picture Storag,Karnataka,75502,15,25,16657
+1825,2026-02-06,Technology,Accessories,Agree Accessorie,Gujarat,11133,1,15,1274
+1826,2026-03-05,Office Supplies,Storage,Stuff Storag,Rajasthan,33590,11,20,3459
+1827,2026-03-14,Technology,Tablets,Worry Tablet,Karnataka,66166,9,35,17712
+1828,2026-01-08,Office Supplies,Labels,Air Label,Maharashtra,15523,13,30,1659
+1829,2026-01-21,Office Supplies,Labels,Its Label,Maharashtra,75818,5,30,20662
+1830,2026-01-02,Furniture,Sofas,Coach Sofa,Maharashtra,16153,3,40,-4751
+1831,2026-03-14,Technology,Laptops,Collection Laptop,Maharashtra,61659,6,10,16701
+1832,2026-03-12,Office Supplies,Storage,Someone Storag,Maharashtra,61013,14,40,12713
+1833,2026-03-19,Furniture,Tables,Policy Table,Karnataka,65060,12,10,5248
+1834,2026-02-28,Technology,Accessories,Including Accessorie,Delhi,29730,7,15,3934
+1835,2026-04-14,Technology,Tablets,Stand Tablet,Maharashtra,943,4,20,206
+1836,2026-01-08,Furniture,Tables,Take Table,Karnataka,4268,8,30,-938
+1837,2026-01-06,Furniture,Bookcases,House Bookcase,Delhi,22375,3,25,-900
+1838,2026-04-17,Furniture,Sofas,Tv Sofa,Delhi,28745,7,30,-4046
+1839,2026-01-10,Office Supplies,Labels,Other Label,Maharashtra,65694,10,5,5313
+1840,2026-01-17,Furniture,Chairs,Hundred Chair,Gujarat,42887,5,40,-3512
+1841,2026-02-14,Furniture,Tables,Material Table,Gujarat,11800,5,35,-1118
+1842,2026-03-05,Technology,Tablets,Item Tablet,Gujarat,62731,9,20,7417
+1843,2026-03-10,Furniture,Tables,Like Table,Rajasthan,12171,14,5,1090
+1844,2026-01-05,Technology,Accessories,Personal Accessorie,Karnataka,68401,2,10,17381
+1845,2026-04-16,Technology,Laptops,Easy Laptop,Delhi,78635,6,30,5646
+1846,2026-03-17,Technology,Tablets,Change Tablet,Gujarat,31910,2,15,3560
+1847,2026-01-09,Office Supplies,Paper,Me Pape,Delhi,26533,6,35,4432
+1848,2026-03-14,Technology,Tablets,Trial Tablet,Delhi,74418,5,15,17749
+1849,2026-04-04,Technology,Accessories,Great Accessorie,Rajasthan,78567,10,20,21323
+1850,2026-03-01,Furniture,Sofas,Financial Sofa,Delhi,52082,6,35,-1966
+1851,2026-02-25,Furniture,Sofas,Benefit Sofa,Rajasthan,67942,14,10,16884
+1852,2026-03-08,Technology,Tablets,Contain Tablet,Karnataka,52885,12,25,7084
+1853,2026-04-20,Office Supplies,Binders,Now Binder,Gujarat,20047,2,40,1944
+1854,2026-04-17,Office Supplies,Storage,Moment Storag,Karnataka,31233,1,30,1579
+1855,2026-04-17,Office Supplies,Pens,Discover Pen,Karnataka,10825,6,10,1672
+1856,2026-01-16,Furniture,Sofas,Heavy Sofa,Rajasthan,79857,1,5,14106
+1857,2026-01-30,Furniture,Tables,Him Table,Maharashtra,4299,8,20,421
+1858,2026-01-18,Technology,Phones,Every Phone,Gujarat,29214,2,15,5246
+1859,2026-01-09,Furniture,Chairs,Challenge Chair,Delhi,26243,8,30,-240
+1860,2026-03-29,Technology,Laptops,Unit Laptop,Delhi,74711,10,25,14040
+1861,2026-01-17,Office Supplies,Storage,Watch Storag,Gujarat,71415,11,5,18144
+1862,2026-02-05,Technology,Accessories,Still Accessorie,Gujarat,18939,10,35,4967
+1863,2026-02-14,Furniture,Bookcases,Member Bookcase,Maharashtra,22167,4,40,-4148
+1864,2026-04-12,Furniture,Chairs,City Chair,Gujarat,5518,4,15,863
+1865,2026-04-25,Furniture,Tables,Above Table,Delhi,23760,11,30,-3553
+1866,2026-01-07,Technology,Laptops,Office Laptop,Rajasthan,66544,12,30,19204
+1867,2026-01-17,Furniture,Sofas,Rest Sofa,Karnataka,9329,13,35,-4411
+1868,2026-01-02,Technology,Laptops,Personal Laptop,Rajasthan,48089,3,25,11341
+1869,2026-01-12,Furniture,Chairs,Learn Chair,Maharashtra,63944,2,40,-1401
+1870,2026-02-08,Technology,Laptops,Almost Laptop,Gujarat,25063,1,10,7318
+1871,2026-03-29,Technology,Laptops,Management Laptop,Rajasthan,25912,6,35,4857
+1872,2026-01-31,Technology,Phones,Statement Phone,Rajasthan,1580,12,35,445
+1873,2026-04-16,Technology,Phones,Success Phone,Karnataka,17157,13,40,4771
+1874,2026-03-17,Office Supplies,Storage,Field Storag,Karnataka,32334,14,10,4740
+1875,2026-01-21,Office Supplies,Paper,Natural Pape,Delhi,12068,12,15,1164
+1876,2026-02-12,Furniture,Chairs,Rate Chair,Gujarat,29205,13,5,8298
+1877,2026-03-20,Furniture,Bookcases,Purpose Bookcase,Gujarat,77907,6,35,-2137
+1878,2026-03-16,Furniture,Tables,Why Table,Maharashtra,77712,12,15,17324
+1879,2026-03-11,Technology,Tablets,Bag Tablet,Karnataka,31669,15,35,6836
+1880,2026-03-14,Technology,Tablets,White Tablet,Delhi,25780,8,10,6452
+1881,2026-03-29,Office Supplies,Binders,Last Binder,Rajasthan,21177,12,10,4658
+1882,2026-02-03,Furniture,Tables,Six Table,Maharashtra,5858,7,35,-3588
+1883,2026-04-20,Furniture,Chairs,Kitchen Chair,Rajasthan,17537,13,20,5216
+1884,2026-01-23,Office Supplies,Pens,Cup Pen,Karnataka,9299,6,35,1124
+1885,2026-04-19,Technology,Accessories,Rate Accessorie,Karnataka,35463,1,15,7083
+1886,2026-03-02,Office Supplies,Storage,Lawyer Storag,Delhi,8029,6,35,981
+1887,2026-02-04,Furniture,Sofas,We Sofa,Karnataka,28965,5,40,-4516
+1888,2026-01-30,Technology,Tablets,Concern Tablet,Rajasthan,5040,6,10,1264
+1889,2026-02-21,Technology,Laptops,Game Laptop,Delhi,53380,14,10,3920
+1890,2026-02-07,Office Supplies,Labels,Hospital Label,Gujarat,5650,11,10,1181
+1891,2026-01-28,Technology,Laptops,Sort Laptop,Gujarat,13175,9,30,1625
+1892,2026-04-16,Furniture,Sofas,One Sofa,Maharashtra,21972,9,10,4813
+1893,2026-02-09,Office Supplies,Pens,Region Pen,Rajasthan,70259,15,25,12440
+1894,2026-03-14,Technology,Laptops,Father Laptop,Delhi,70143,7,40,18917
+1895,2026-04-03,Technology,Laptops,May Laptop,Delhi,65342,4,5,4847
+1896,2026-05-01,Office Supplies,Paper,Evening Pape,Rajasthan,18716,6,30,2755
+1897,2026-03-10,Furniture,Chairs,Eye Chair,Maharashtra,47946,11,40,-655
+1898,2026-01-21,Technology,Laptops,Board Laptop,Delhi,48400,14,20,13912
+1899,2026-02-06,Furniture,Sofas,Decide Sofa,Maharashtra,28322,5,10,6523
+1900,2026-04-14,Furniture,Tables,Clearly Table,Karnataka,73273,5,10,11484
+1901,2026-01-10,Furniture,Chairs,Recognize Chair,Delhi,16721,11,10,2784
+1902,2026-04-17,Office Supplies,Labels,Scientist Label,Delhi,76659,13,35,10129
+1903,2026-04-16,Technology,Laptops,East Laptop,Rajasthan,30053,1,25,8217
+1904,2026-02-09,Furniture,Chairs,Tonight Chair,Maharashtra,18344,11,25,-1524
+1905,2026-03-11,Office Supplies,Labels,Site Label,Karnataka,27748,2,40,3058
+1906,2026-01-06,Office Supplies,Labels,Red Label,Delhi,47615,13,25,12455
+1907,2026-01-16,Furniture,Bookcases,Performance Bookcase,Maharashtra,64268,2,30,-800
+1908,2026-04-16,Technology,Accessories,East Accessorie,Karnataka,40523,4,5,10228
+1909,2026-04-06,Technology,Phones,For Phone,Rajasthan,2526,1,5,557
+1910,2026-02-23,Office Supplies,Paper,National Pape,Rajasthan,51005,7,40,7247
+1911,2026-03-22,Technology,Tablets,Heavy Tablet,Delhi,25179,1,5,1997
+1912,2026-01-28,Office Supplies,Paper,Real Pape,Delhi,22986,13,30,5217
+1913,2026-04-29,Furniture,Chairs,Everything Chair,Rajasthan,46054,12,25,-2929
+1914,2026-02-07,Furniture,Tables,Alone Table,Karnataka,26084,5,25,-890
+1915,2026-04-16,Office Supplies,Storage,Toward Storag,Delhi,52345,1,35,4643
+1916,2026-04-07,Office Supplies,Pens,Baby Pen,Gujarat,47498,14,35,12824
+1917,2026-03-30,Furniture,Tables,As Table,Maharashtra,7015,10,40,-4468
+1918,2026-02-11,Furniture,Chairs,Cultural Chair,Karnataka,78925,5,10,23419
+1919,2026-03-27,Technology,Phones,Want Phone,Rajasthan,10808,11,40,647
+1920,2026-03-20,Furniture,Sofas,Simply Sofa,Rajasthan,9944,13,40,-2149
+1921,2026-04-25,Technology,Phones,Fact Phone,Maharashtra,29200,4,25,5818
+1922,2026-03-31,Technology,Accessories,Process Accessorie,Gujarat,13985,12,10,1706
+1923,2026-02-24,Office Supplies,Storage,Enter Storag,Karnataka,28726,2,10,8342
+1924,2026-03-09,Technology,Tablets,Add Tablet,Rajasthan,77726,5,40,10886
+1925,2026-03-25,Technology,Tablets,That Tablet,Maharashtra,13042,5,25,1096
+1926,2026-03-10,Technology,Accessories,Society Accessorie,Maharashtra,76820,4,40,18696
+1927,2026-04-04,Office Supplies,Labels,Summer Label,Rajasthan,79136,13,40,8794
+1928,2026-01-25,Office Supplies,Storage,Car Storag,Maharashtra,52244,15,10,14813
+1929,2026-03-06,Furniture,Chairs,Soldier Chair,Gujarat,72603,10,10,4587
+1930,2026-01-04,Furniture,Bookcases,Professor Bookcase,Rajasthan,56113,2,5,7360
+1931,2026-04-19,Office Supplies,Paper,Benefit Pape,Karnataka,32573,13,30,6610
+1932,2026-02-07,Furniture,Tables,Full Table,Karnataka,43000,14,20,6784
+1933,2026-02-13,Office Supplies,Labels,Foot Label,Gujarat,30597,8,40,9017
+1934,2026-01-11,Office Supplies,Storage,Local Storag,Maharashtra,56409,14,25,8948
+1935,2026-03-22,Office Supplies,Binders,Special Binder,Delhi,16508,3,15,1001
+1936,2026-01-14,Office Supplies,Paper,Drop Pape,Delhi,53641,9,30,14179
+1937,2026-05-01,Technology,Laptops,Happen Laptop,Rajasthan,26220,11,40,1611
+1938,2026-03-05,Technology,Phones,Old Phone,Maharashtra,30592,13,5,4753
+1939,2026-03-10,Technology,Accessories,Cell Accessorie,Gujarat,60196,1,10,5480
+1940,2026-03-04,Technology,Accessories,Focus Accessorie,Rajasthan,76337,1,5,18128
+1941,2026-03-19,Office Supplies,Binders,Pattern Binder,Karnataka,56449,10,25,11777
+1942,2026-04-07,Technology,Phones,None Phone,Karnataka,21515,14,30,6366
+1943,2026-03-03,Technology,Accessories,Power Accessorie,Karnataka,37301,15,15,8878
+1944,2026-01-24,Office Supplies,Storage,Effort Storag,Rajasthan,15680,14,35,2942
+1945,2026-04-03,Office Supplies,Paper,Center Pape,Karnataka,66103,8,20,8690
+1946,2026-04-30,Technology,Accessories,Traditional Accessorie,Maharashtra,48818,10,25,7647
+1947,2026-01-24,Furniture,Chairs,Traditional Chair,Karnataka,5936,12,35,-662
+1948,2026-01-11,Furniture,Tables,Event Table,Rajasthan,73430,10,15,17696
+1949,2026-01-22,Furniture,Chairs,Score Chair,Rajasthan,46937,3,5,8413
+1950,2026-02-23,Technology,Tablets,Course Tablet,Delhi,59908,7,10,11713
+1951,2026-02-08,Furniture,Bookcases,Weight Bookcase,Delhi,43611,12,15,11023
+1952,2026-02-08,Technology,Tablets,Career Tablet,Rajasthan,18315,7,5,1600
+1953,2026-01-04,Furniture,Bookcases,Property Bookcase,Karnataka,39884,4,25,-1113
+1954,2026-04-01,Technology,Phones,Officer Phone,Karnataka,71107,4,40,9848
+1955,2026-04-09,Office Supplies,Labels,More Label,Karnataka,79271,10,5,4480
+1956,2026-04-17,Furniture,Sofas,Again Sofa,Rajasthan,66251,15,35,-1251
+1957,2026-01-03,Office Supplies,Storage,Particular Storag,Rajasthan,57269,9,15,8240
+1958,2026-03-12,Office Supplies,Binders,Church Binder,Maharashtra,38491,6,10,10999
+1959,2026-03-05,Technology,Tablets,Simple Tablet,Karnataka,9672,12,40,1872
+1960,2026-02-16,Office Supplies,Labels,Without Label,Gujarat,55134,6,15,4968
+1961,2026-04-22,Furniture,Chairs,Hotel Chair,Delhi,44761,2,30,-2058
+1962,2026-04-23,Office Supplies,Binders,Floor Binder,Gujarat,4643,2,20,276
+1963,2026-04-07,Technology,Laptops,Lay Laptop,Maharashtra,13618,2,15,3453
+1964,2026-04-23,Technology,Tablets,School Tablet,Delhi,33345,6,35,5152
+1965,2026-01-26,Furniture,Sofas,Natural Sofa,Rajasthan,33394,12,20,3157
+1966,2026-01-13,Office Supplies,Pens,Account Pen,Rajasthan,17377,11,25,1530
+1967,2026-04-01,Furniture,Bookcases,Base Bookcase,Delhi,39340,11,30,-3788
+1968,2026-01-31,Furniture,Tables,Decade Table,Gujarat,6797,7,20,913
+1969,2026-01-27,Technology,Phones,Need Phone,Karnataka,20984,14,20,3468
+1970,2026-04-05,Furniture,Bookcases,Either Bookcase,Rajasthan,49133,3,35,-2130
+1971,2026-03-10,Technology,Phones,Total Phone,Rajasthan,41622,5,20,7261
+1972,2026-03-29,Furniture,Chairs,Hope Chair,Maharashtra,50506,11,40,-2430
+1973,2026-03-03,Technology,Phones,Without Phone,Maharashtra,45810,7,30,4897
+1974,2026-03-08,Furniture,Bookcases,Window Bookcase,Gujarat,34343,1,30,-2419
+1975,2026-02-17,Office Supplies,Pens,Fill Pen,Karnataka,67025,4,25,11152
+1976,2026-01-29,Furniture,Chairs,Source Chair,Delhi,38122,8,40,-428
+1977,2026-01-03,Technology,Laptops,Agreement Laptop,Maharashtra,26095,13,5,2386
+1978,2026-01-08,Furniture,Tables,Face Table,Rajasthan,42283,7,30,-2248
+1979,2026-02-11,Office Supplies,Pens,Thus Pen,Maharashtra,43203,11,20,4106
+1980,2026-03-20,Technology,Phones,Near Phone,Delhi,55800,7,35,7327
+1981,2026-01-09,Technology,Accessories,Station Accessorie,Maharashtra,67243,1,40,17779
+1982,2026-03-11,Furniture,Chairs,State Chair,Maharashtra,21509,1,30,-148
+1983,2026-04-04,Furniture,Sofas,Consumer Sofa,Karnataka,33514,1,35,-1036
+1984,2026-01-19,Technology,Phones,Economy Phone,Gujarat,41729,13,15,11850
+1985,2026-02-15,Office Supplies,Binders,Pay Binder,Gujarat,11257,9,20,604
+1986,2026-01-11,Furniture,Tables,Year Table,Maharashtra,29889,7,25,-102
+1987,2026-03-27,Technology,Laptops,Goal Laptop,Rajasthan,36176,9,30,10506
+1988,2026-02-20,Furniture,Chairs,Page Chair,Delhi,1677,4,35,-1542
+1989,2026-03-14,Office Supplies,Paper,Responsibility Pape,Gujarat,63815,13,20,6042
+1990,2026-04-26,Office Supplies,Labels,Stage Label,Delhi,40272,12,20,10094
+1991,2026-03-14,Office Supplies,Paper,Ok Pape,Karnataka,17369,2,5,1219
+1992,2026-02-23,Technology,Tablets,Need Tablet,Gujarat,29877,5,40,7752
+1993,2026-01-03,Furniture,Sofas,Month Sofa,Delhi,58372,12,15,11549
+1994,2026-04-26,Furniture,Sofas,Let Sofa,Rajasthan,68109,5,20,9946
+1995,2026-04-22,Furniture,Chairs,Result Chair,Karnataka,62311,7,15,18299
+1996,2026-02-16,Office Supplies,Storage,Receive Storag,Gujarat,25414,8,5,6611
+1997,2026-03-17,Furniture,Tables,Represent Table,Gujarat,73980,3,35,-4579
+1998,2026-02-15,Office Supplies,Pens,Under Pen,Rajasthan,38970,2,35,11186
+1999,2026-04-18,Technology,Laptops,Public Laptop,Karnataka,19694,9,35,4415
