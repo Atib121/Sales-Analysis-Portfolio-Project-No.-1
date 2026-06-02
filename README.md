@@ -27,5 +27,3 @@ V Mall needed visibility into ₹40M annual sales to answer:
 1. **Executive Summary**: KPIs + Monthly trend + Top states/categories
 2. **Insights**: Profit leak analysis + Seasonal patterns + Whitespace opportunities 
 3. **Recommendations**: Prioritized action plan with estimated margin recovery
-
-## 📂 Project Structure
